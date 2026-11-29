@@ -6,6 +6,7 @@ tags: project matlab communication
 comments: true
 project: false
 emoji: 📶
+math: true
 ---
 
 A double-sideband suppressed-carrier communication system design project. The design in this project are presented in three major parts, which are modulation, distortion and demodulation of the signal. The project can also be 

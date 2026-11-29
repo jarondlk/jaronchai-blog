@@ -23,7 +23,7 @@ layout: default
     </p>
   </div>
 
-  <aside class="home-brief" aria-label="Current coordinates">
+  <aside class="home-brief" aria-label="Affiliations">
     <!-- <p class="home-brief__label">Current Affiliations</p> -->
     <dl>
       <div>
@@ -132,35 +132,9 @@ layout: default
   </div>
 
   <ol class="talk-list talk-list--compact">
-  {% for talk in talks_sorted limit: 5 %}
-    {% assign links = talk.links %}
-
-    <li class="talk-item">
-      <time class="talk-date" datetime="{{ talk.date }}">{{ talk.date | date: "%b %-d, %Y" }}</time>
-      <div class="talk-body">
-        <div class="talk-row">
-          <div class="talk-left">
-            <div class="talk-title">{{ talk.title }}</div>
-            <div class="talk-meta">
-              {% if talk.event %}{{ talk.event }}{% if links.website %}<a class="talk-meta-link" href="{{ links.website }}" aria-label="{{ talk.event }} website"><span aria-hidden="true">↗</span></a>{% endif %}{% endif %}
-              {% if talk.location %}{% if talk.event %} · {% endif %}{{ talk.location }}{% endif %}
-            </div>
-
-            {% if links.slides or links.video or links.paper or links.abstract or links.poster or links.award %}
-            <div class="talk-links">
-              {% if links.slides %}<a class="talk-link" href="{{ links.slides }}">Slides</a>{% endif %}
-              {% if links.video %}<a class="talk-link" href="{{ links.video }}">Video</a>{% endif %}
-              {% if links.paper %}<a class="talk-link" href="{{ links.paper }}">Paper</a>{% endif %}
-              {% if links.abstract %}<a class="talk-link" href="{{ links.abstract }}">Abstract</a>{% endif %}
-              {% if links.poster %}<a class="talk-link" href="{{ links.poster }}">Poster</a>{% endif %}
-              {% if links.award %}<a class="talk-link" href="{{ links.award }}">Award</a>{% endif %}
-            </div>
-            {% endif %}
-          </div>
-        </div>
-      </div>
-    </li>
-  {% endfor %}
+  {%- for talk in talks_sorted limit: 5 %}
+    {% include talk.html talk=talk tag="li" heading="h3" date_format="%b %-d, %Y" %}
+  {%- endfor %}
   </ol>
 </section>
 

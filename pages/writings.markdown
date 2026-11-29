@@ -41,6 +41,34 @@ permalink: /writings/
   <!-- <p class="section-kicker">Notes archive</p> -->
   <h2 id="writing-notes">Notes and project writing</h2>
 
+  {%- assign all_tags = "" -%}
+  {%- for post in site.posts -%}
+    {%- for tag in post.tags -%}
+      {%- assign all_tags = all_tags | append: tag | append: " " -%}
+    {%- endfor -%}
+  {%- endfor -%}
+  {%- assign all_tags = all_tags | split: " " | uniq | sort %}
+
+  <div class="writings-filter" data-writings-filter hidden>
+    <label class="writings-filter__search">
+      <span class="visually-hidden">Search writing</span>
+      <input type="search" placeholder="Search titles and summaries" autocomplete="off">
+    </label>
+    <div class="writings-filter__tags" role="group" aria-label="Filter by tag">
+      <button type="button" class="tag-chip" data-tag="" aria-pressed="true">All</button>
+      {%- for tag in all_tags %}
+        {%- assign tag_count = 0 -%}
+        {%- for post in site.posts -%}
+          {%- if post.tags contains tag -%}{%- assign tag_count = tag_count | plus: 1 -%}{%- endif -%}
+        {%- endfor -%}
+        {%- if tag_count > 1 %}
+      <button type="button" class="tag-chip" data-tag="{{ tag }}" aria-pressed="false">{{ tag }} <span class="tag-chip__count">{{ tag_count }}</span></button>
+        {%- endif -%}
+      {%- endfor %}
+    </div>
+    <p class="writings-filter__status" data-filter-status aria-live="polite"></p>
+  </div>
+
   {% assign current_year = "" %}
 
   <div class="weblog-record">
@@ -49,18 +77,23 @@ permalink: /writings/
       {% assign post_year = post.date | date: "%Y" %}
       {% if post_year != current_year %}
         {% assign current_year = post_year %}
-        <h3 class="weblog-year">{{ post_year }}</h3>
+        <h3 class="weblog-year" data-post-year="{{ post_year }}">{{ post_year }}</h3>
       {% endif %}
 
-      <article class="weblog-entry">
+      {%- assign summary = post.description | default: post.excerpt | strip_html | strip_newlines | truncatewords: 26 %}
+      <article class="weblog-entry" data-post-entry data-year="{{ post_year }}" data-tags="{{ post.tags | join: ' ' }}">
         <time class="weblog-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d" }}</time>
         <div>
           <h4 class="weblog-title">
             <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
           </h4>
+          {%- if summary != "" %}
+          <p class="weblog-summary">{{ summary }}</p>
+          {%- endif %}
         </div>
       </article>
     {% endunless %}
   {% endfor %}
   </div>
+  <p class="writings-filter__empty" data-filter-empty hidden>No posts match. <a href="{{ '/writings/' | relative_url }}">Clear filters</a></p>
 </section>

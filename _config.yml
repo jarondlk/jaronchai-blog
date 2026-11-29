@@ -29,6 +29,7 @@ timezone: Asia/Tokyo
 github_username: jarondlk
 linkedin_username: Jaronchai
 instagram_username: jarondlk
+google_analytics: G-97LHVZPD6N
 
 header_pages:
   - pages/about.markdown
@@ -36,6 +37,7 @@ header_pages:
   # - pages/projects.markdown
   - pages/talks.markdown
   - pages/resume.markdown
+  - pages/now.markdown
   # - pages/contact.markdown
 
 show_excerpts: false

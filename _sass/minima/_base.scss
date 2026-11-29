@@ -15,8 +15,8 @@ dl, dd, ol, ul, figure {
  */
 body {
   font: $base-font-weight #{$base-font-size}/#{$base-line-height} $base-font-family;
-  color: $text-color;
-  background-color: $background-color;
+  color: var(--text);
+  background-color: var(--bg);
   -webkit-text-size-adjust: 100%;
   -webkit-font-feature-settings: "kern" 1;
      -moz-font-feature-settings: "kern" 1;
@@ -108,7 +108,7 @@ hr {
   margin-top: 2em;
   margin-bottom: 2em;
   border: none;
-  border-top: 1px solid #ccc;
+  border-top: 1px solid var(--rule);
 }
 
 
@@ -119,9 +119,9 @@ hr {
  * Links
  */
 a {
-  color: $text-color;
+  color: var(--text);
   text-decoration: underline;
-  text-decoration-color: rgba($accent-blue, .62);
+  text-decoration-color: var(--rule-strong);
   text-decoration-thickness: 1px;
   text-underline-offset: .18em;
 
@@ -130,8 +130,8 @@ a {
   // }
 
   &:hover {
-    color: $text-color;
-    text-decoration-color: $accent-blue-ink;
+    color: var(--text);
+    text-decoration-color: var(--accent-ink);
   }
 
   .social-media-list &:hover {
@@ -148,7 +148,7 @@ a {
  * Blockquotes
  */
 blockquote {
-  color: $grey-color;
+  color: var(--muted);
   @include relative-font-size(1.125);
   letter-spacing: 0;
   font-style: italic;
@@ -166,9 +166,9 @@ blockquote {
 pre,
 code {
   @include relative-font-size(0.9375);
-  border: 1px solid $editorial-rule;
+  border: 1px solid var(--rule);
   border-radius: 0;
-  background-color: $accent-blue-soft;
+  background-color: var(--code-bg);
   font-family: $editorial-mono;
 }
 
@@ -231,7 +231,7 @@ pre {
     width: 16px;
     height: 16px;
     display: inline-block;
-    fill: #{$grey-color};
+    fill: var(--muted);
     padding-right: 5px;
     vertical-align: text-top;
 }
@@ -277,7 +277,7 @@ table {
   margin-bottom: $spacing-unit;
   width: 100%;
   text-align: $table-text-align;
-  color: lighten($text-color, 18%);
+  color: var(--text);
   border-collapse: collapse;
   // border: 1px solid $grey-color-light;
   border: none;
@@ -290,7 +290,7 @@ table {
     padding: ($spacing-unit / 3) ($spacing-unit / 2);
   }
   th {
-    background-color: lighten($grey-color-light, 3%);
+    background-color: var(--code-bg);
     // border: 1px solid darken($grey-color-light, 4%);
     border: none;
     border-bottom-color: darken($grey-color-light, 12%);

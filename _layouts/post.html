@@ -4,22 +4,45 @@ layout: default
 <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
 
   <header class="post-header">
+    <p class="post-back"><a href="{{ '/writings/' | relative_url }}">← Writings</a></p>
     <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
     <p class="post-meta">
-      {{ site.author | escape }}
-      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
-        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-        {{ page.date | date: date_format }}
-      </time>
-      {%- if page.author -%}
-      • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card"
-          itemprop="name">{{ page.author }}</span></span>
-      {%- endif -%}</p>
+      {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+      {%- assign words = content | strip_html | number_of_words -%}
+      {%- assign minutes = words | divided_by: 220 | at_least: 1 -%}
+      <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ page.author | default: site.author | escape }}</span></span>
+      <span aria-hidden="true">·</span>
+      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: date_format }}</time>
+      <span aria-hidden="true">·</span>
+      <span>{{ minutes }} min read</span>
+    </p>
+    {%- if page.tags.size > 0 %}
+    <ul class="post-tags" aria-label="Tags">
+      {%- for tag in page.tags %}
+      <li><a href="{{ '/writings/' | relative_url }}?tag={{ tag | uri_escape }}">#{{ tag }}</a></li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
   </header>
 
   <div class="post-content e-content" itemprop="articleBody">
     {{ content }}
   </div>
+
+  <nav class="post-nav" aria-label="More writing">
+    {%- if page.previous %}
+    <a class="post-nav__link post-nav__link--prev" href="{{ page.previous.url | relative_url }}" rel="prev">
+      <span class="post-nav__label">← Older</span>
+      <span class="post-nav__title">{{ page.previous.title | escape }}</span>
+    </a>
+    {%- else %}<span></span>{%- endif %}
+    {%- if page.next %}
+    <a class="post-nav__link post-nav__link--next" href="{{ page.next.url | relative_url }}" rel="next">
+      <span class="post-nav__label">Newer →</span>
+      <span class="post-nav__title">{{ page.next.title | escape }}</span>
+    </a>
+    {%- endif %}
+  </nav>
 
   {%- if site.disqus.shortname -%}
   {%- include disqus_comments.html -%}
@@ -28,6 +51,9 @@ layout: default
   <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
 </article>
 
-<!-- Add LaTex functionality -->
-<script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript">
+{%- if page.math -%}
+<script>
+  window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };
 </script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+{%- endif -%}

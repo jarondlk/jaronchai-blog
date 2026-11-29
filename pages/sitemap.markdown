@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Metadata
+title: Site index
 permalink: /sitemap/
 ---
 
@@ -211,7 +211,7 @@ permalink: /sitemap/
     <li>
       <span class="sitemap-date">Index</span>
       <div class="sitemap-copy">
-        <a href="{{ '/sitemap/' | relative_url }}">Metadata</a>
+        <a href="{{ '/sitemap/' | relative_url }}">Site index</a>
         <p>Live site overview, route index, and content counts.</p>
       </div>
     </li>

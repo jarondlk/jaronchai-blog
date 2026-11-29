@@ -44,3 +44,7 @@ make serve PORT=4000
 - Mark selected writing with `featured: true` in front matter.
 - Mark selected work with `project: true` in front matter.
 - Add or update talk entries in `_data/talks.yml`.
+- After adding talk photos, run `make thumbs` to create the 900px display copies in `assets/talks/thumbs/` (macOS `sips`). The originals open full-size in the image viewer. An image entry can be a path or `{ src, alt }` for custom alt text; a talk with a `video` can set `video_poster`.
+- Add `math: true` to a post's front matter to load MathJax.
+- Colours live as CSS custom properties in `_sass/minima/_tokens.scss` (light + dark). Use `--accent-ink`, not `--accent`, for text and icons.
+- Small enhancements (image viewer, Writings filter) are in `assets/js/site.js`; the site works without it.

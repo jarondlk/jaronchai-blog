@@ -1,0 +1,42 @@
+/**
+ * Colour tokens. Light is the default; dark follows the OS setting.
+ * Sass colour variables in minima.scss are kept only for legacy maths;
+ * all rendered colours should come from these custom properties.
+ */
+:root {
+  color-scheme: light dark;
+
+  --bg: #fffefd;
+  --text: #23201b;
+  --text-soft: #38342c;
+  --muted: #5f6970;
+  --rule: #dceff8;
+  --code-bg: #f3fbff;
+  --accent: #56B4E9;      // decorative only (rules, bars); ~2.2:1 on --bg
+  --accent-ink: #1f6f99;  // text, icons, focus rings; 5.5:1 on --bg
+  --rule-faint: rgba(86, 180, 233, .16);
+  --rule-soft: rgba(86, 180, 233, .26);
+  --rule-mid: rgba(86, 180, 233, .5);
+  --rule-strong: rgba(86, 180, 233, .62);
+  --selection: rgba(86, 180, 233, .24);
+  --backdrop: rgba(16, 18, 20, .88);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15181b;
+    --text: #e7e5e0;
+    --text-soft: #d3d0c9;
+    --muted: #a2acb3;
+    --rule: #263540;
+    --code-bg: #1b2329;
+    --accent: #56B4E9;
+    --accent-ink: #7ec8f0;
+    --rule-faint: rgba(86, 180, 233, .14);
+    --rule-soft: rgba(86, 180, 233, .24);
+    --rule-mid: rgba(86, 180, 233, .42);
+    --rule-strong: rgba(86, 180, 233, .55);
+    --selection: rgba(86, 180, 233, .32);
+    --backdrop: rgba(0, 0, 0, .9);
+  }
+}

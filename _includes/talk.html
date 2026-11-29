@@ -1,0 +1,77 @@
+{%- comment -%}
+  One talk record.
+  include.talk     – entry from _data/talks.yml
+  include.full     – true on /talks/ (adds description, images, video)
+  include.date_format, include.tag (li|article), include.heading (div|h3)
+  Images may be a path string or { src, alt }. Display copies come from
+  assets/talks/thumbs/ (run `make thumbs`); the original opens on click.
+{%- endcomment -%}
+{%- assign talk = include.talk -%}
+{%- assign links = talk.links -%}
+{%- assign tag = include.tag | default: "article" -%}
+{%- assign heading = include.heading | default: "h3" -%}
+<{{ tag }} class="{% if include.full %}talk-entry{% else %}talk-item{% endif %}">
+  <time class="talk-date" datetime="{{ talk.date }}">{{ talk.date | date: include.date_format }}</time>
+  <div class="talk-body">
+    <{{ heading }} class="talk-title">{{ talk.title }}</{{ heading }}>
+    <p class="talk-meta">
+      {%- if talk.event -%}
+        {{ talk.event }}{% if links.website %}<a class="talk-meta-link" href="{{ links.website }}" aria-label="{{ talk.event }} website (external)"><span aria-hidden="true">↗</span></a>{% endif %}
+      {%- endif -%}
+      {%- if talk.location -%}{% if talk.event %} · {% endif %}{{ talk.location }}{%- endif -%}
+    </p>
+
+    {%- if links.slides or links.video or links.paper or links.abstract or links.poster or links.award %}
+    <div class="talk-links">
+      {% if links.slides %}<a class="talk-link" href="{{ links.slides }}">Slides</a>{% endif %}
+      {% if links.video %}<a class="talk-link" href="{{ links.video }}">Video</a>{% endif %}
+      {% if links.paper %}<a class="talk-link" href="{{ links.paper }}">Paper</a>{% endif %}
+      {% if links.abstract %}<a class="talk-link" href="{{ links.abstract }}">Abstract</a>{% endif %}
+      {% if links.poster %}<a class="talk-link" href="{{ links.poster }}">Poster</a>{% endif %}
+      {% if links.award %}<a class="talk-link" href="{{ links.award }}">Award</a>{% endif %}
+    </div>
+    {%- endif %}
+
+    {%- if include.full %}
+      {%- if talk.description %}
+      <p class="talk-desc">{{ talk.description }}</p>
+      {%- endif %}
+
+      {%- assign image_count = talk.images | size -%}
+      {%- if image_count > 0 %}
+      <div class="talk-images">
+        {%- for img in talk.images -%}
+          {%- if img.src -%}
+            {%- assign img_src = img.src -%}
+            {%- assign img_alt = img.alt -%}
+          {%- else -%}
+            {%- assign img_src = img -%}
+            {%- capture img_alt -%}Photo {{ forloop.index }} of {{ image_count }} from {{ talk.event | default: talk.title }}{%- endcapture -%}
+          {%- endif -%}
+          {%- assign img_stem = img_src | remove_first: "assets/talks/" | split: "." | pop | join: "." -%}
+          {%- assign img_thumb = "assets/talks/thumbs/" | append: img_stem | append: ".jpg" %}
+        <a class="talk-image" href="{{ img_src | relative_url }}" data-lightbox="{{ talk.date }}">
+          <img src="{{ img_thumb | relative_url }}" alt="{{ img_alt | escape }}" loading="lazy" decoding="async">
+        </a>
+        {%- endfor %}
+      </div>
+      {%- endif %}
+
+      {%- if talk.video %}
+        {%- assign poster = talk.video_poster -%}
+        {%- if poster == nil and image_count > 0 -%}
+          {%- assign first_img = talk.images | first -%}
+          {%- assign first_src = first_img.src | default: first_img -%}
+          {%- assign poster_stem = first_src | remove_first: "assets/talks/" | split: "." | pop | join: "." -%}
+          {%- assign poster = "assets/talks/thumbs/" | append: poster_stem | append: ".jpg" -%}
+        {%- endif %}
+      <div class="talk-video">
+        <video controls preload="none"{% if poster %} poster="{{ poster | relative_url }}"{% endif %}>
+          <source src="{{ talk.video | relative_url }}" type="video/mp4">
+          <a href="{{ talk.video | relative_url }}">Open video</a>
+        </video>
+      </div>
+      {%- endif %}
+    {%- endif %}
+  </div>
+</{{ tag }}>
