@@ -11,6 +11,23 @@ $base-font-weight: 400 !default;
 $small-font-size:  $base-font-size * 0.875 !default;
 $base-line-height: 1.65 !default;
 
+// Type scale: every font-size on the site should be one of these.
+// 12 labels/dates · 14 meta · 16 UI · 18 reading/list titles · 22 section heads
+// 28 statements · 40 page titles · 48 the home name only.
+$fs-label:   .75rem !default;
+$fs-small:   .875rem !default;
+$fs-base:    1rem !default;
+$fs-read:    1.125rem !default;
+$fs-h3:      1.375rem !default;
+$fs-h2:      1.75rem !default;
+$fs-title:   2.5rem !default;
+$fs-display: 3rem !default;
+
+// Reading measure (Bringhurst: 45–75 characters, ~66 ideal).
+$measure-serif: 43rem !default;  // Literata 18px ≈ 66 chars
+$measure-sans:  34rem !default;  // Plex Sans 16px ≈ 68 chars
+$caps-tracking: .06em !default;  // Butterick: 5–12% for all caps
+
 $spacing-unit:     40px !default;
 
 $text-color:       #23201b !default;

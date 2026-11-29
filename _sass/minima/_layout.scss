@@ -15,7 +15,7 @@
 }
 
 .post-meta {
-  font-size: $small-font-size;
+  font-size: $fs-small;
   color: var(--muted);
 }
 
@@ -23,11 +23,7 @@
   margin-bottom: $spacing-unit;
 
   h4 {
-    @include relative-font-size(1.25);
-
-    @include media-query($on-laptop) {
-      @include relative-font-size(1.125);
-    }
+    font-size: $fs-read;
   }
 }
 
@@ -74,7 +70,7 @@ a {
   background: var(--bg);
   border: 1px solid var(--accent);
   color: var(--text);
-  font-size: .86rem;
+  font-size: $fs-small;
   font-weight: 600;
   padding: .35rem .55rem;
   text-decoration: none;
@@ -122,7 +118,7 @@ a:focus-visible,
   margin: 0;
   padding: .35rem 0;
   line-height: 1;
-  font-size: 1.08rem;
+  font-size: $fs-read;
   font-weight: 600;
 
   &,
@@ -153,7 +149,7 @@ a:focus-visible,
   display: inline-block;
   margin: 0;
   color: var(--muted);
-  font-size: .78rem;
+  font-size: $fs-label;
   font-weight: 600;
   letter-spacing: 0;
   line-height: 1;
@@ -163,6 +159,7 @@ a:focus-visible,
   text-decoration-thickness: 1px;
   text-underline-offset: .35em;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
 
   &:not(:last-child) {
     margin-right: 0;
@@ -191,7 +188,7 @@ a:focus-visible,
 
 .post-title {
   color: var(--text);
-  font-size: 2.45rem;
+  font-size: $fs-title;
   font-weight: 500;
   line-height: 1.08;
 }
@@ -200,13 +197,13 @@ a:focus-visible,
   color: var(--text);
 
   h2 {
-    font-size: 1.55rem;
+    font-size: $fs-h3;
     font-weight: 500;
     line-height: 1.25;
   }
 
   h3 {
-    font-size: 1.06rem;
+    font-size: $fs-read;
     font-weight: 500;
     line-height: 1.3;
   }
@@ -216,7 +213,7 @@ a:focus-visible,
   max-width: 680px;
   color: var(--muted);
   font-family: $editorial-serif;
-  font-size: 1.12rem;
+  font-size: $fs-h3;
   line-height: 1.55;
 }
 
@@ -233,17 +230,18 @@ a:focus-visible,
 .section-kicker {
   margin-bottom: .85rem;
   color: var(--text);
-  font-size: .78rem;
+  font-size: $fs-label;
   font-weight: 600;
   letter-spacing: 0;
   line-height: 1.2;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
 }
 
 .home-issue h1 {
   margin-bottom: 1.1rem;
   color: var(--text);
-  font-size: 3rem;
+  font-size: $fs-display;
   font-weight: 500;
   line-height: .98;
 }
@@ -255,7 +253,7 @@ a:focus-visible,
 .home-deck {
   max-width: 710px;
   color: var(--text-soft);
-  font-size: 1.22rem;
+  font-size: $fs-h3;
   line-height: 1.5;
 }
 
@@ -264,8 +262,8 @@ a:focus-visible,
   max-width: 650px;
   margin: 1.8rem 0 0;
   padding-top: .9rem;
-  color: var(--muted);
-  font-size: .98rem;
+  color: var(--text);
+  font-size: $fs-read;
   line-height: 1.55;
 }
 
@@ -278,9 +276,10 @@ a:focus-visible,
 .home-brief__label {
   margin-bottom: .9rem;
   color: var(--text);
-  font-size: .78rem;
+  font-size: $fs-label;
   font-weight: 600;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
 }
 
 .home-brief dl {
@@ -294,14 +293,14 @@ a:focus-visible,
 .home-brief dt {
   margin-bottom: .15rem;
   color: var(--text);
-  font-size: .82rem;
+  font-size: $fs-label;
   font-weight: 600;
 }
 
 .home-brief dd {
   margin: 0;
   color: var(--muted);
-  font-size: .92rem;
+  font-size: $fs-small;
   line-height: 1.45;
 }
 
@@ -355,7 +354,7 @@ a:focus-visible,
   display: block;
   margin-top: .75rem;
   color: var(--muted);
-  font-size: .88rem;
+  font-size: $fs-small;
 }
 
 .editorial-copy p,
@@ -377,7 +376,7 @@ a:focus-visible,
 .section-link {
   display: inline-block;
   color: var(--text);
-  font-size: .8rem;
+  font-size: $fs-label;
   font-weight: 600;
   letter-spacing: 0;
   padding: .4rem 0;
@@ -386,6 +385,7 @@ a:focus-visible,
   text-decoration-thickness: 1px;
   text-underline-offset: .3em;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
   white-space: nowrap;
 }
 
@@ -432,15 +432,16 @@ a:focus-visible,
 .editorial-date,
 .talk-date {
   color: var(--muted);
-  font-size: .82rem;
+  font-size: $fs-label;
   font-weight: 600;
   letter-spacing: 0;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
 }
 
 .editorial-title {
   color: var(--text);
-  font-size: 1.08rem;
+  font-size: $fs-read;
   font-weight: 400;
   line-height: 1.3;
   text-decoration: none;
@@ -458,25 +459,27 @@ a:focus-visible,
 
 .output-type {
   color: var(--muted);
-  font-size: .82rem;
+  font-size: $fs-label;
   font-weight: 600;
   letter-spacing: 0;
   margin: 0;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
 }
 
 .output-status {
   color: var(--text);
-  font-size: .78rem;
+  font-size: $fs-label;
   font-weight: 600;
   margin: 0 0 .25rem;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
 }
 
 .output-title {
   color: var(--text);
   display: inline;
-  font-size: 1.08rem;
+  font-size: $fs-read;
   font-weight: 500;
   line-height: 1.3;
   margin: 0;
@@ -490,7 +493,7 @@ a.output-title:hover {
 
 .output-meta {
   color: var(--text);
-  font-size: .92rem;
+  font-size: $fs-small;
   margin: .3rem 0 0;
 }
 
@@ -507,10 +510,11 @@ a.output-title:hover {
 
 .upcoming-date {
   color: var(--muted);
-  font-size: .82rem;
+  font-size: $fs-label;
   font-weight: 600;
   letter-spacing: 0;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
 }
 
 .upcoming-copy {
@@ -523,7 +527,7 @@ a.output-title:hover {
   display: inline-flex;
   gap: .28rem;
   align-items: baseline;
-  font-size: 1.08rem;
+  font-size: $fs-read;
   font-weight: 500;
   line-height: 1.3;
   text-decoration: none;
@@ -542,7 +546,7 @@ a.output-title:hover {
 
 .upcoming-meta {
   color: var(--text);
-  font-size: .92rem;
+  font-size: $fs-small;
   margin: .25rem 0 0;
 }
 
@@ -562,7 +566,7 @@ a.output-title:hover {
 }
 
 .home-archive h2 {
-  font-size: 1.24rem;
+  font-size: $fs-h3;
   font-weight: 500;
 }
 
@@ -575,7 +579,7 @@ a.output-title:hover {
 }
 
 .home-archive .editorial-title {
-  font-size: 1rem;
+  font-size: $fs-read;
   font-weight: 400;
 }
 
@@ -588,7 +592,7 @@ a.output-title:hover {
   margin: 2.75rem 0 0;
   padding-top: .65rem;
   color: var(--text);
-  font-size: 1.18rem;
+  font-size: $fs-h3;
   font-family: $editorial-sans;
   font-weight: 500;
 }
@@ -611,7 +615,7 @@ a.output-title:hover {
 .talk-title {
   margin: 0;
   color: var(--text);
-  font-size: 1.06rem;
+  font-size: $fs-read;
   font-weight: 500;
   line-height: 1.28;
 }
@@ -619,7 +623,7 @@ a.output-title:hover {
 .talk-meta {
   margin: .25rem 0 0;
   color: var(--muted);
-  font-size: .94rem;
+  font-size: $fs-small;
 }
 
 .talk-meta-link:hover {
@@ -637,7 +641,7 @@ a.output-title:hover {
 .talk-link {
   display: inline-block;
   color: var(--text);
-  font-size: .76rem;
+  font-size: $fs-label;
   font-weight: 600;
   letter-spacing: 0;
   line-height: 1.35;
@@ -647,6 +651,7 @@ a.output-title:hover {
   text-decoration-thickness: 1px;
   text-underline-offset: .3em;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
   white-space: nowrap;
 }
 
@@ -707,7 +712,7 @@ a.output-title:hover {
 
 .writings-section h2 {
   margin-top: 0;
-  font-size: 1.18rem;
+  font-size: $fs-h3;
   font-weight: 500;
 }
 
@@ -720,7 +725,7 @@ a.output-title:hover {
   margin: 2.5rem 0 .65rem;
   padding-top: .65rem;
   color: var(--text);
-  font-size: 1.08rem;
+  font-size: $fs-read;
   font-weight: 500;
 }
 
@@ -735,14 +740,15 @@ a.output-title:hover {
 
 .weblog-date {
   color: var(--muted);
-  font-size: .82rem;
+  font-size: $fs-label;
   font-weight: 600;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
 }
 
 .weblog-title {
   margin: 0;
-  font-size: 1rem;
+  font-size: $fs-read;
   font-weight: 400;
   line-height: 1.3;
 }
@@ -759,12 +765,12 @@ a.output-title:hover {
 
 
 .post-content .weblog-year {
-  font-size: 1.08rem;
+  font-size: $fs-read;
   font-weight: 500;
 }
 
 .post-content .weblog-title {
-  font-size: 1rem;
+  font-size: $fs-read;
   font-weight: 400;
 }
 
@@ -829,30 +835,31 @@ a.output-title:hover {
 
 .type-specimen--serif .type-specimen__sample {
   font-family: $editorial-serif;
-  font-size: 2rem;
+  font-size: $fs-h2;
   font-weight: 500;
 }
 
 .type-specimen--sans .type-specimen__sample {
   font-family: $editorial-sans;
-  font-size: 1.38rem;
+  font-size: $fs-h3;
   font-weight: 500;
 }
 
 .type-specimen--mono .type-specimen__sample {
   color: var(--accent-ink);
   font-family: $editorial-mono;
-  font-size: .92rem;
+  font-size: $fs-small;
   line-height: 1.5;
 }
 
 .type-specimen h3 {
   margin: 0;
   color: var(--text);
-  font-size: .84rem;
+  font-size: $fs-label;
   font-weight: 600;
   letter-spacing: 0;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
 }
 
 .type-specimen > div > p {
@@ -869,7 +876,7 @@ a.output-title:hover {
 .about-deck {
   color: var(--text-soft);
   font-family: $editorial-serif;
-  font-size: 1.12rem;
+  font-size: $fs-h3;
   line-height: 1.62;
 }
 
@@ -883,7 +890,7 @@ a.output-title:hover {
 .about-links a {
   border-bottom: 1px solid var(--accent);
   color: var(--text);
-  font-size: .92rem;
+  font-size: $fs-small;
   font-weight: 500;
   text-decoration: none;
 }
@@ -897,7 +904,7 @@ a.output-title:hover {
 .about-section h2 {
   margin: 0 0 1rem;
   color: var(--text);
-  font-size: 1.18rem;
+  font-size: $fs-h3;
   font-weight: 500;
   letter-spacing: 0;
   line-height: 1.3;
@@ -927,9 +934,10 @@ a.output-title:hover {
 .about-facts dt {
   margin: 0;
   color: var(--muted);
-  font-size: .75rem;
+  font-size: $fs-label;
   font-weight: 600;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
 }
 
 .about-facts dd {
@@ -946,7 +954,7 @@ a.output-title:hover {
 .about-faq h3 {
   margin: 0;
   color: var(--text);
-  font-size: 1rem;
+  font-size: $fs-base;
   font-weight: 500;
 }
 
@@ -969,9 +977,10 @@ a.output-title:hover {
 
 .about-timeline time {
   color: var(--muted);
-  font-size: .82rem;
+  font-size: $fs-label;
   font-weight: 600;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
 }
 
 .about-timeline span {
@@ -985,7 +994,7 @@ a.output-title:hover {
 .about-updated {
   color: var(--muted);
   margin-top: 2.75rem;
-  font-size: .86rem;
+  font-size: $fs-small;
 }
 
 .now-hero {
@@ -996,14 +1005,14 @@ a.output-title:hover {
 .now-deck {
   color: var(--text-soft);
   font-family: $editorial-serif;
-  font-size: 1.14rem;
+  font-size: $fs-h3;
   line-height: 1.62;
 }
 
 .now-updated,
 .now-note {
   color: var(--muted);
-  font-size: .86rem;
+  font-size: $fs-small;
 }
 
 .now-section {
@@ -1016,7 +1025,7 @@ a.output-title:hover {
 .now-section h2 {
   margin: 0 0 .8rem;
   color: var(--text);
-  font-size: 1.18rem;
+  font-size: $fs-h3;
   font-weight: 500;
   letter-spacing: 0;
   line-height: 1.3;
@@ -1058,7 +1067,7 @@ a.output-title:hover {
 .sitemap-section h2 {
   margin: 0 0 1rem;
   color: var(--text);
-  font-size: 1.18rem;
+  font-size: $fs-h3;
   font-weight: 500;
   letter-spacing: 0;
   line-height: 1.3;
@@ -1079,17 +1088,18 @@ a.output-title:hover {
 .metadata-grid dt {
   color: var(--text);
   font-family: $editorial-serif;
-  font-size: 1.55rem;
+  font-size: $fs-h2;
   line-height: 1;
 }
 
 .metadata-grid dd {
   color: var(--muted);
-  font-size: .75rem;
+  font-size: $fs-label;
   font-weight: 600;
   line-height: 1.35;
   margin: .25rem 0 0;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
 }
 
 .metadata-note {
@@ -1112,17 +1122,18 @@ a.output-title:hover {
 .asset-summary-grid dt {
   color: var(--text);
   font-family: $editorial-serif;
-  font-size: 1.35rem;
+  font-size: $fs-h3;
   line-height: 1;
 }
 
 .asset-summary-grid dd {
   color: var(--muted);
-  font-size: .72rem;
+  font-size: $fs-label;
   font-weight: 600;
   line-height: 1.35;
   margin: .22rem 0 0;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
 }
 
 .asset-groups {
@@ -1154,7 +1165,7 @@ a.output-title:hover {
   content: "+";
   color: var(--accent-ink);
   font-family: $editorial-mono;
-  font-size: .82rem;
+  font-size: $fs-label;
   font-weight: 500;
   margin-right: .45rem;
 }
@@ -1170,9 +1181,10 @@ a.output-title:hover {
 
 .asset-group summary small {
   color: var(--muted);
-  font-size: .74rem;
+  font-size: $fs-label;
   font-weight: 600;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
 }
 
 .asset-list {
@@ -1191,17 +1203,18 @@ a.output-title:hover {
 
 .asset-kind {
   color: var(--muted);
-  font-size: .72rem;
+  font-size: $fs-label;
   font-weight: 600;
   line-height: 1.45;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
 }
 
 .asset-copy a {
   border-bottom: 1px solid var(--rule-mid);
   color: var(--text);
   font-family: $editorial-mono;
-  font-size: .82rem;
+  font-size: $fs-label;
   line-height: 1.45;
   overflow-wrap: anywhere;
   text-decoration: none;
@@ -1213,7 +1226,7 @@ a.output-title:hover {
 
 .asset-copy p {
   color: var(--muted);
-  font-size: .82rem;
+  font-size: $fs-label;
   margin: .16rem 0 0;
 }
 
@@ -1226,10 +1239,11 @@ a.output-title:hover {
 .metadata-design h3 {
   margin: 0 0 .65rem;
   color: var(--text);
-  font-size: .78rem;
+  font-size: $fs-label;
   font-weight: 600;
   letter-spacing: 0;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
 }
 
 .palette-list--compact {
@@ -1249,7 +1263,7 @@ a.output-title:hover {
 }
 
 .palette-list--compact p {
-  font-size: .88rem;
+  font-size: $fs-small;
   line-height: 1.35;
 }
 
@@ -1268,15 +1282,15 @@ a.output-title:hover {
 }
 
 .type-specimen-list--compact .type-specimen--serif .type-specimen__sample {
-  font-size: 1.5rem;
+  font-size: $fs-h3;
 }
 
 .type-specimen-list--compact .type-specimen--sans .type-specimen__sample {
-  font-size: 1.1rem;
+  font-size: $fs-read;
 }
 
 .type-specimen-list--compact .type-specimen--mono .type-specimen__sample {
-  font-size: .86rem;
+  font-size: $fs-small;
 }
 
 .type-specimen-list--compact .type-specimen h3 {
@@ -1313,7 +1327,7 @@ a.output-title:hover {
 }
 
 .sitemap-list--pages .sitemap-copy p {
-  font-size: .9rem;
+  font-size: $fs-small;
 }
 
 .sitemap-list:not(.sitemap-list--pages) li:first-child {
@@ -1323,10 +1337,11 @@ a.output-title:hover {
 
 .sitemap-date {
   color: var(--muted);
-  font-size: .78rem;
+  font-size: $fs-label;
   font-weight: 600;
   line-height: 1.45;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
 }
 
 .sitemap-copy a {
@@ -1366,7 +1381,7 @@ a.output-title:hover {
 .resume-links a {
   border-bottom: 1px solid var(--accent);
   color: var(--text);
-  font-size: .92rem;
+  font-size: $fs-small;
   font-weight: 500;
   text-decoration: none;
 }
@@ -1380,7 +1395,7 @@ a.output-title:hover {
 .resume-section h2 {
   margin: 0 0 1rem;
   color: var(--text);
-  font-size: 1.18rem;
+  font-size: $fs-h3;
   font-weight: 500;
   letter-spacing: 0;
   line-height: 1.3;
@@ -1402,16 +1417,17 @@ a.output-title:hover {
 
 .resume-date {
   color: var(--muted);
-  font-size: .8rem;
+  font-size: $fs-label;
   font-weight: 600;
   line-height: 1.35;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
 }
 
 .resume-entry h3 {
   margin: 0;
   color: var(--text);
-  font-size: 1.08rem;
+  font-size: $fs-read;
   font-weight: 500;
   line-height: 1.3;
 }
@@ -1458,13 +1474,13 @@ img[alt=guitar] {
 .copyright {
   color: var(--muted);
   margin-top: .75rem;
-  font-size: .78rem;
+  font-size: $fs-label;
 }
 
 .footer-underline {
   display: inline-block;
   color: var(--muted);
-  font-size: .86rem;
+  font-size: $fs-small;
   margin: 0 .35rem;
   padding: .3rem 0;
   text-decoration: underline;
@@ -1476,7 +1492,7 @@ img[alt=guitar] {
 
 .footer-separator {
   color: var(--muted);
-  font-size: .86rem;
+  font-size: $fs-small;
   margin: 0 .35rem;
 }
 
@@ -1498,13 +1514,13 @@ img[alt=guitar] {
   }
 
   .post-title {
-    font-size: 2.05rem;
+    font-size: 2rem;
   }
 
   .page-intro,
   .about-deck,
   .now-deck {
-    font-size: 1.02rem;
+    font-size: $fs-read;
   }
 
   .site-header .wrapper {
@@ -1546,15 +1562,15 @@ img[alt=guitar] {
     display: inline-block;
     margin-left: 0;
     padding: .55rem 0;
-    font-size: .76rem;
+    font-size: $fs-label;
   }
 
   .home-issue h1 {
-    font-size: 2.32rem;
+    font-size: 2.25rem;
   }
 
   .home-deck {
-    font-size: 1.08rem;
+    font-size: $fs-read;
   }
 
   .home-section {
@@ -1677,7 +1693,7 @@ summary:focus-visible {
 
 .post-back {
   margin: 0 0 .9rem;
-  font-size: .82rem;
+  font-size: $fs-label;
   font-weight: 600;
 }
 
@@ -1718,7 +1734,7 @@ summary:focus-visible {
   border: 1px solid var(--rule-soft);
   background: transparent;
   color: var(--muted);
-  font: 500 .78rem/1 $editorial-sans;
+  font: 500 $fs-small/1 $editorial-sans;
   padding: 0 .6rem;
   text-decoration: none;
   cursor: pointer;
@@ -1733,7 +1749,7 @@ summary:focus-visible {
 .tag-chip__count {
   margin-left: .35rem;
   color: var(--muted);
-  font-size: .7rem;
+  font-size: $fs-label;
 }
 
 .tag-chip[aria-pressed="true"] {
@@ -1765,9 +1781,10 @@ summary:focus-visible {
 .post-nav__label {
   display: block;
   color: var(--muted);
-  font-size: .75rem;
+  font-size: $fs-label;
   font-weight: 600;
   text-transform: uppercase;
+  letter-spacing: $caps-tracking;
 }
 
 .post-nav__title {
@@ -1796,7 +1813,7 @@ summary:focus-visible {
   border-radius: 0;
   background: var(--bg);
   color: var(--text);
-  font: 400 .95rem/1.3 $editorial-sans;
+  font: 400 $fs-base/1.3 $editorial-sans;
   padding: .45rem .7rem;
 }
 
@@ -1814,7 +1831,7 @@ summary:focus-visible {
 .writings-filter__status {
   margin: .8rem 0 0;
   color: var(--muted);
-  font-size: .82rem;
+  font-size: $fs-label;
 }
 
 .writings-filter__empty {
@@ -1835,7 +1852,7 @@ summary:focus-visible {
   margin: .25rem 0 0;
   max-width: 680px;
   color: var(--muted);
-  font-size: .92rem;
+  font-size: $fs-small;
   line-height: 1.5;
 }
 
@@ -1892,7 +1909,7 @@ summary:focus-visible {
 .lightbox__caption {
   margin-top: .6rem;
   color: rgba(255, 255, 255, .8);
-  font-size: .82rem;
+  font-size: $fs-label;
 }
 
 .lightbox__btn {
@@ -1949,5 +1966,199 @@ summary:focus-visible {
     top: auto;
     bottom: .75rem;
     transform: none;
+  }
+}
+
+// ===========================================================================
+// TYPOGRAPHY AND READING (2026-11)
+// Literata carries long-form reading; IBM Plex Sans carries the interface.
+// Running text uses the ink colour; grey is for metadata only.
+// ===========================================================================
+
+// --- Post body (articles only; pages reuse .post-content for UI lists) ------
+
+.prose {
+  font-family: $editorial-serif;
+  font-size: $fs-read;
+  line-height: 1.7;
+
+  // Text blocks keep a comfortable measure; figures, code and tables
+  // may use the full column.
+  > p,
+  > ul,
+  > ol,
+  > dl,
+  > blockquote,
+  > h1,
+  > h2,
+  > h3,
+  > h4,
+  > h5,
+  > h6,
+  > hr {
+    max-width: $measure-serif;
+  }
+
+  > p:has(> img),
+  > p:has(> a > img) {
+    max-width: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: $editorial-sans;
+    color: var(--text);
+    line-height: 1.3;
+  }
+
+  // A stray Markdown "# Heading" inside a post sits below the page title.
+  h1 {
+    font-size: $fs-h2;
+    font-weight: 500;
+    margin-top: 2.4em;
+  }
+
+  h2 {
+    font-size: $fs-h3;
+    font-weight: 600;
+    margin-top: 2.4em;
+  }
+
+  h3 {
+    font-size: $fs-read;
+    font-weight: 600;
+    margin-top: 2em;
+  }
+
+  h4,
+  h5,
+  h6 {
+    font-size: $fs-base;
+    font-weight: 600;
+    margin-top: 1.8em;
+  }
+
+  li {
+    margin-bottom: .4em;
+  }
+
+  blockquote {
+    border-left: 2px solid var(--rule-mid);
+    color: var(--text-soft);
+    font-size: $fs-read;
+    padding-left: 1.1rem;
+  }
+
+  // Interface-like content inside posts stays in the sans face.
+  table,
+  figcaption,
+  .highlight,
+  pre {
+    font-family: $editorial-sans;
+  }
+
+  table {
+    font-size: $fs-small;
+  }
+
+  pre,
+  pre code {
+    font-family: $editorial-mono;
+    font-size: $fs-small;
+    line-height: 1.55;
+  }
+
+  :not(pre) > code {
+    font-size: .84em;
+  }
+
+  // Math keeps the reading size.
+  mjx-container {
+    font-size: 100% !important;
+  }
+}
+
+pre,
+code {
+  font-size: $fs-small;
+}
+
+// --- Measure for sans prose elsewhere ---------------------------------------
+
+.focus-lead > p,
+.about-section > p,
+.about-grid p,
+.about-faq p,
+.now-section p,
+.now-list,
+.talk-desc,
+.output-copy p:not(.output-status):not(.output-meta),
+.upcoming-copy p:not(.upcoming-meta),
+.weblog-summary,
+.resume-entry ul {
+  max-width: $measure-sans;
+}
+
+.page-intro,
+.about-deck,
+.now-deck {
+  max-width: $measure-serif;
+}
+
+// --- Ink for running text ---------------------------------------------------
+
+.editorial-copy p,
+.talk-desc,
+.about-section > p,
+.about-grid p,
+.about-faq p,
+.now-section p,
+.now-list,
+.output-copy p:not(.output-status):not(.output-meta),
+.upcoming-copy p:not(.upcoming-meta),
+.type-specimen > div > p,
+.palette-list p {
+  color: var(--text);
+}
+
+// --- Headings and statements -------------------------------------------------
+
+.focus-lead h2 {
+  font-family: $editorial-serif;
+  font-size: $fs-h2;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.home-section h2:not(#current-focus),
+.writings-section h2 {
+  font-size: $fs-h3;
+  font-weight: 500;
+}
+
+.page-intro,
+.about-deck,
+.now-deck {
+  font-size: $fs-h3;
+  line-height: 1.5;
+}
+
+@include media-query($on-palm) {
+  .prose {
+    line-height: 1.65;
+  }
+
+  .focus-lead h2 {
+    font-size: $fs-h3;
+  }
+
+  .page-intro,
+  .about-deck,
+  .now-deck {
+    font-size: $fs-read;
   }
 }
