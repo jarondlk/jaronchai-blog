@@ -107,9 +107,10 @@
       });
       if (empty) empty.hidden = shown !== 0;
       if (status) {
-        status.textContent = (state.tag || q)
-          ? shown + (shown === 1 ? " post" : " posts") + " shown"
-          : entries.length + " posts";
+        // Only speak up while a filter is active.
+        var filtering = Boolean(state.tag || q);
+        status.hidden = !filtering;
+        status.textContent = filtering ? shown + (shown === 1 ? " post" : " posts") : "";
       }
       if (push) {
         var next = new URLSearchParams();

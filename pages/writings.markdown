@@ -50,10 +50,6 @@ permalink: /writings/
   {%- assign all_tags = all_tags | split: " " | uniq | sort %}
 
   <div class="writings-filter" data-writings-filter hidden>
-    <label class="writings-filter__search">
-      <span class="visually-hidden">Search writing</span>
-      <input type="search" placeholder="Search titles and summaries" autocomplete="off">
-    </label>
     <div class="writings-filter__tags" role="group" aria-label="Filter by tag">
       <button type="button" class="tag-chip" data-tag="" aria-pressed="true">All</button>
       {%- for tag in all_tags %}
@@ -62,11 +58,15 @@ permalink: /writings/
           {%- if post.tags contains tag -%}{%- assign tag_count = tag_count | plus: 1 -%}{%- endif -%}
         {%- endfor -%}
         {%- if tag_count > 1 %}
-      <button type="button" class="tag-chip" data-tag="{{ tag }}" aria-pressed="false">{{ tag }} <span class="tag-chip__count">{{ tag_count }}</span></button>
+      <button type="button" class="tag-chip" data-tag="{{ tag }}" aria-pressed="false">{{ tag }}</button>
         {%- endif -%}
       {%- endfor %}
     </div>
-    <p class="writings-filter__status" data-filter-status aria-live="polite"></p>
+    <label class="writings-filter__search">
+      <span class="visually-hidden">Search writing</span>
+      <input type="search" placeholder="Search writing" autocomplete="off">
+    </label>
+    <p class="writings-filter__status" data-filter-status aria-live="polite" hidden></p>
   </div>
 
   {% assign current_year = "" %}

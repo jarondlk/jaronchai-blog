@@ -1594,10 +1594,11 @@ summary:focus-visible {
   color: var(--muted);
 }
 
+// Tags read as quiet text: muted until hovered or selected, no boxes.
 .post-tags {
   display: flex;
   flex-wrap: wrap;
-  gap: .4rem;
+  gap: 0 1rem;
   list-style: none;
   margin: .75rem 0 0;
   padding: 0;
@@ -1609,34 +1610,28 @@ summary:focus-visible {
 
 .post-tags a,
 .tag-chip {
-  display: inline-flex;
-  align-items: center;
-  min-height: 28px;
-  border: 1px solid var(--rule-soft);
-  background: transparent;
+  display: inline-block;
+  border: 0;
+  background: none;
   color: var(--muted);
-  font: 500 $fs-small/1 $editorial-sans;
-  padding: 0 .6rem;
-  text-decoration: none;
+  font: 400 #{$fs-small}/1.3 $editorial-sans;
+  padding: .3rem 0;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .3em;
   cursor: pointer;
 }
 
 .post-tags a:hover,
 .tag-chip:hover {
-  border-color: var(--accent);
   color: var(--text);
-}
-
-.tag-chip__count {
-  margin-left: .35rem;
-  color: var(--muted);
-  font-size: $fs-label;
+  text-decoration-color: var(--rule-strong);
 }
 
 .tag-chip[aria-pressed="true"] {
-  background: var(--code-bg);
-  border-color: var(--accent-ink);
   color: var(--text);
+  text-decoration-color: var(--accent);
 }
 
 .post-tags--end {
@@ -1684,36 +1679,50 @@ summary:focus-visible {
 // --- Writings --------------------------------------------------------------
 
 .writings-filter {
-  margin: 1.25rem 0 0;
-}
-
-.writings-filter__search input {
-  width: 100%;
-  max-width: 420px;
-  min-height: 40px;
-  border: 1px solid var(--rule-soft);
-  border-radius: 0;
-  background: var(--bg);
-  color: var(--text);
-  font: 400 $fs-base/1.3 $editorial-sans;
-  padding: .45rem .7rem;
-}
-
-.writings-filter__search input:focus {
-  border-color: var(--accent-ink);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .5rem 2rem;
+  margin: .75rem 0 0;
 }
 
 .writings-filter__tags {
   display: flex;
   flex-wrap: wrap;
-  gap: .4rem;
-  margin-top: .8rem;
+  gap: 0 1.1rem;
+}
+
+.writings-filter__search input {
+  width: 15rem;
+  max-width: 100%;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  border-radius: 0;
+  background: transparent;
+  color: var(--text);
+  font: 400 #{$fs-small}/1.3 $editorial-sans;
+  padding: .4rem 0;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.writings-filter__search input::placeholder {
+  color: var(--muted);
+}
+
+// Focus shows as a 2px ink underline instead of a box.
+.writings-filter__search input:focus {
+  border-bottom-color: var(--accent-ink);
+  box-shadow: 0 1px 0 var(--accent-ink);
+  outline: none;
 }
 
 .writings-filter__status {
-  margin: .8rem 0 0;
+  flex-basis: 100%;
+  margin: 0;
   color: var(--muted);
-  font-size: $fs-label;
+  font-size: $fs-small;
 }
 
 .writings-filter__empty {
@@ -1723,7 +1732,14 @@ summary:focus-visible {
 
 .writings-filter + .weblog-record,
 [data-writings-filter] ~ .weblog-record {
-  margin-top: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+@include media-query($on-palm) {
+  .writings-filter__search,
+  .writings-filter__search input {
+    width: 100%;
+  }
 }
 
 .weblog-title a {
