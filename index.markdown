@@ -29,13 +29,13 @@ layout: default
       <div>
         <dt>Institute</dt>
         <dd>
-          Tohoku University, Graduate School of Information Sciences (GSIS)<a class="affiliation-link" href="https://www.is.tohoku.ac.jp/en/" aria-label="Tohoku University Graduate School of Information Sciences website"><span aria-hidden="true">↗</span></a>
+          <a href="https://www.is.tohoku.ac.jp/en/">Tohoku University, Graduate School of Information Sciences (GSIS)</a>
         </dd>
       </div>
       <div>
         <dt>Laboratory</dt>
         <dd>
-          Information Biology Laboratory<a class="affiliation-link" href="https://www.bio.is.tohoku.ac.jp/en/" aria-label="Information Biology Laboratory website"><span aria-hidden="true">↗</span></a>
+          <a href="https://www.bio.is.tohoku.ac.jp/en/">Information Biology Laboratory</a>
         </dd>
       </div>
       <div>
@@ -43,8 +43,8 @@ layout: default
         <dd>
           WPI-AIMEC,
           MEXT,
-          ASPIRE<a class="affiliation-link" href="https://www.jst.go.jp/aspire/en/about_en.html" aria-label="ASPIRE website"><span aria-hidden="true">↗</span></a>,
-          GP-EES<a class="affiliation-link" href="https://gp-ees.tohoku.ac.jp/en/" aria-label="GP-EES website"><span aria-hidden="true">↗</span></a>
+          <a href="https://www.jst.go.jp/aspire/en/about_en.html">ASPIRE</a>,
+          <a href="https://gp-ees.tohoku.ac.jp/en/">GP-EES</a>
         </dd>
       </div>
     </dl>
@@ -53,7 +53,6 @@ layout: default
 
 <section class="home-section home-section--focus" aria-labelledby="current-focus">
   <div class="focus-lead">
-    <p class="section-kicker">Current focus</p>
     <h2 id="current-focus">Making biological monitoring data interoperable.</h2>
     <p>
       I work across bioinformatics, data infrastructure, and scientific workflow design,
@@ -95,7 +94,6 @@ layout: default
 {% if upcoming_conferences.size > 0 %}
 <section class="home-section home-upcoming" aria-labelledby="upcoming-conferences">
   <div class="section-heading">
-    <p class="section-kicker">Upcoming events</p>
     <h2 id="upcoming-conferences">Where I will be next</h2>
   </div>
 
@@ -106,7 +104,7 @@ layout: default
       <div class="upcoming-copy">
         {% if conference.website %}
         <a class="upcoming-title" href="{{ conference.website }}">
-          {{ conference.title }}<span aria-hidden="true">↗</span>
+          {{ conference.title }}
         </a>
         {% else %}
         <span class="upcoming-title">{{ conference.title }}</span>
