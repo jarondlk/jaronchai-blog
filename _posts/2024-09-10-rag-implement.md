@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "How to LLM+RAG with Milvus VectorDB WALKTHROUGH"
+title:  "Building LLM + RAG search with Milvus: a walkthrough"
 date:   2024-09-10 07:00:00 +0700
 comments: True
 featured: true

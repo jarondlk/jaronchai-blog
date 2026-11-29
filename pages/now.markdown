@@ -23,7 +23,7 @@ permalink: /now/
 </section>
 
 <section class="now-section" aria-labelledby="now-outside">
-  <h2 id="now-outside">Outside Work</h2>
+  <h2 id="now-outside">Outside work</h2>
   <p>
     Keeping notes on coffee, useful tools, stationery, and small systems that
     make research life feel more orderly. Still happiest when there is a good

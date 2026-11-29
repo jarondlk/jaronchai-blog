@@ -1349,7 +1349,7 @@ img[alt=guitar] {
 }
 
 .footer-center {
-  text-align: center;
+  text-align: left;
 }
 
 .copyright {
@@ -1362,7 +1362,7 @@ img[alt=guitar] {
   display: inline-block;
   color: var(--muted);
   font-size: $fs-small;
-  margin: 0 .35rem;
+  margin: 0 .9rem 0 0;
   padding: .3rem 0;
   text-decoration: underline;
 }
@@ -1374,7 +1374,7 @@ img[alt=guitar] {
 .footer-separator {
   color: var(--muted);
   font-size: $fs-small;
-  margin: 0 .35rem;
+  margin: 0 .9rem 0 0;
 }
 
 @include media-query($on-laptop) {
@@ -1637,6 +1637,10 @@ summary:focus-visible {
   background: var(--code-bg);
   border-color: var(--accent-ink);
   color: var(--text);
+}
+
+.post-tags--end {
+  margin-top: 2.5rem;
 }
 
 .post-nav {

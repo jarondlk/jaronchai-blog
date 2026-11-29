@@ -40,7 +40,7 @@ permalink: /about/
 </section>
 
 <section class="about-section" aria-labelledby="about-work">
-  <h2 id="about-work">What I Work On</h2>
+  <h2 id="about-work">What I work on</h2>
   <div class="about-grid">
     <article>
       <h3>Bioinformatics</h3>
@@ -50,7 +50,7 @@ permalink: /about/
       </p>
     </article>
     <article>
-      <h3>Research Data Systems</h3>
+      <h3>Research data systems</h3>
       <p>
         Interoperable data infrastructure: pipelines,
         storage, semantic search, observability, and interfaces.
@@ -66,7 +66,7 @@ permalink: /about/
 </section>
 
 <section class="about-section" aria-labelledby="about-style">
-  <h2 id="about-style">How I Work</h2>
+  <h2 id="about-style">How I work</h2>
   <p>
     I care about clean systems. My background moves between research,
     data engineering, backend systems, and data infrastructure.
@@ -74,10 +74,10 @@ permalink: /about/
 </section>
 
 <section class="about-section" aria-labelledby="about-personal">
-  <h2 id="about-personal">Outside The Lab</h2>
+  <h2 id="about-personal">Outside the lab</h2>
   <div class="about-grid">
     <article>
-      <h3>Notes And Systems</h3>
+      <h3>Notes and systems</h3>
       <p>
         Building personal knowledge systems, directories, dashboards.
       </p>
@@ -99,7 +99,7 @@ permalink: /about/
 </section>
 
 <section class="about-section" aria-labelledby="about-timeline">
-  <h2 id="about-timeline">Short Timeline</h2>
+  <h2 id="about-timeline">Short timeline</h2>
   <ol class="about-timeline">
     <li>
       <time>October 2026 - Now</time>

@@ -9,7 +9,7 @@ layout: default
 
 <section class="home-issue" aria-labelledby="home-title">
   <div class="home-issue__copy">
-    <p class="home-kicker">PhD Student at Tohoku University</p>
+    <p class="home-kicker">PhD student in information sciences</p>
     <h1 id="home-title">
       Jaronchai
       <span>Dilokkalayakul</span>
@@ -19,7 +19,7 @@ layout: default
     </p> -->
 
     <p class="home-context">
-      Data engineer and bioinformatics researcher, focusing on heterogeneous data integration. Tohoku University, Sendai. From Bangkok, previously data engineer at IBM.
+      Data engineer and bioinformatics researcher, focusing on heterogeneous data integration. Based in Sendai, from Bangkok, previously a data engineer at IBM.
     </p>
   </div>
 

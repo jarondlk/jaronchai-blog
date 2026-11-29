@@ -16,18 +16,19 @@ layout: default
       <span aria-hidden="true">·</span>
       <span>{{ minutes }} min read</span>
     </p>
-    {%- if page.tags.size > 0 %}
-    <ul class="post-tags" aria-label="Tags">
-      {%- for tag in page.tags %}
-      <li><a href="{{ '/writings/' | relative_url }}?tag={{ tag | uri_escape }}">#{{ tag }}</a></li>
-      {%- endfor %}
-    </ul>
-    {%- endif %}
   </header>
 
   <div class="post-content prose e-content" itemprop="articleBody">
     {{ content }}
   </div>
+
+  {%- if page.tags.size > 0 %}
+  <ul class="post-tags post-tags--end" aria-label="Tags">
+    {%- for tag in page.tags %}
+    <li><a href="{{ '/writings/' | relative_url }}?tag={{ tag | uri_escape }}">#{{ tag }}</a></li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
 
   <nav class="post-nav" aria-label="More writing">
     {%- if page.previous %}
