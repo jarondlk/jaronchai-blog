@@ -1,11 +1,7 @@
 ---
-layout: page
+layout: redirect
 title: Writings
 permalink: /weblog/
+redirect_to: /writings/
+sitemap: false
 ---
-
-<meta http-equiv="refresh" content="0; url={{ '/writings/' | relative_url }}">
-
-<p class="page-intro">
-  This page has moved to <a href="{{ '/writings/' | relative_url }}">Writings</a>.
-</p>

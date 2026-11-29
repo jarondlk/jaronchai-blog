@@ -6,7 +6,7 @@ permalink: /resume/
 
 <section class="resume-hero" aria-label="Resume contacts">
   <nav class="resume-links" aria-label="Resume links">
-    <a href="mailto:jaron.dilok@gmail.com">jaron.dilok@gmail.com</a>
+    <a href="mailto:{{ site.email }}">{{ site.email }}</a>
     <a href="https://www.linkedin.com/in/jaronchai/">LinkedIn</a>
   </nav>
 </section>

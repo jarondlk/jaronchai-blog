@@ -1,0 +1,19 @@
+{%- comment -%}
+  Minimal redirect page. Front matter: redirect_to: /new/path/
+  (Same idea as jekyll-redirect-from, without the extra plugin.)
+{%- endcomment -%}
+{%- assign target = page.redirect_to | relative_url -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting…</title>
+  <link rel="canonical" href="{{ page.redirect_to | absolute_url }}">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="refresh" content="0; url={{ target }}">
+  <script>location.replace("{{ target }}" + location.search + location.hash);</script>
+</head>
+<body>
+  <p>This page has moved to <a href="{{ target }}">{{ page.redirect_to | absolute_url }}</a>.</p>
+</body>
+</html>

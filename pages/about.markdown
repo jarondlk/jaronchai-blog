@@ -10,7 +10,7 @@ permalink: /about/
     I am Jaronchai Dilokkalayakul, a PhD Student at Tohoku University, and a data engineer and bioinformatics researcher, focusing on heterogeneous data integration.
   </p>
   <nav class="about-links" aria-label="Profile links">
-    <a href="mailto:jaron.dilok@gmail.com">Email</a>
+    <a href="mailto:{{ site.email }}">Email</a>
     <a href="{{ '/resume' | relative_url }}">Resume</a>
     <a href="{{ '/talks' | relative_url }}">Talks</a>
     <a href="{{ '/writings' | relative_url }}">Writing</a>
