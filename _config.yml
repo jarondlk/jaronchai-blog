@@ -37,7 +37,6 @@ header_pages:
   # - pages/projects.markdown
   - pages/talks.markdown
   - pages/resume.markdown
-  - pages/now.markdown
   # - pages/contact.markdown
 
 show_excerpts: false
