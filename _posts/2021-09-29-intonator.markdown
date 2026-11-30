@@ -241,7 +241,7 @@ plt.show()
 print("Accuracy of SVM model: ", accuracy_score(y_test, svm_y_pred))
 ```
 
-![Confusion Matrix]({{site.baseurl}}/assets/image/intonator/confusion-intonator.png)
+![Confusion Matrix]({{site.baseurl}}/assets/image/intonator/confusion-intonator.png){: loading="lazy" decoding="async" width="822" height="748"}
 
 ### Exporting the Model
 

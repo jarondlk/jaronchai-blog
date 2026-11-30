@@ -36,7 +36,7 @@
     data.
   links:
     website: "https://pub.confit.atlas.jp/en/event/ibs2026"
-    website: "https://wpi-aimec.jp/en/activities/5409/"
+    # WPI-AIMEC activity report: https://wpi-aimec.jp/en/activities/5409/
     slides: "/assets/talks/2026-06-29/ibs2026-slides.pdf"
     abstract: "/assets/talks/2026-06-29/ibs2026-abstract.pdf"
     poster: "/assets/talks/2026-06-29/ibs2026-poster.pdf"

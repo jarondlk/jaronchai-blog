@@ -23,7 +23,7 @@ The DSB-SC system composed of:
 
 Double Sideband Suppressed Carrier transmission is the transmission of a modulated wave, which only sidebands are transmitted through the communication system, while the carrier wave is being suppressed.
 
-![Diagram of double-sideband suppressed-carrier transmission]({{ site.baseurl }}/assets/image/dsbsc/1.png)
+![Time-domain plots of a message signal, a carrier signal and the resulting DSB-SC modulated signal]({{ site.baseurl }}/assets/image/dsbsc/1.webp){: loading="lazy" decoding="async" width="2332" height="902"}
 
 In example above, the frequency of message and carrier wave is 100Hz and 500Hz respectively and the amplitude of both is 1.
 
@@ -31,7 +31,7 @@ In example above, the frequency of message and carrier wave is 100Hz and 500Hz r
 
 #### Design a DSB-SC communication system following the diagram below
 
-![DSB-SC system diagram: modulation, channel distortion, demodulation and low-pass filter]({{ site.baseurl }}/assets/image/dsbsc/2.png)
+![DSB-SC system diagram: modulation, channel distortion, demodulation and low-pass filter]({{ site.baseurl }}/assets/image/dsbsc/2.png){: loading="lazy" decoding="async" width="2032" height="336"}
 
 Given channel characteristic $$ H(f)=e^{-2j\pi30t}+e^{-2j\pi5t} $$
 
@@ -87,13 +87,13 @@ Baseband signals are signals that occupied the range of frequencies, which has n
 
 The message signal and the carrier signal, $$c(t)=A_ccos(2\pi f_ct)$$ with carrier signal amplitude of 1 and frequency of 1kHz is plotted and shown below.
 
-![Message signal and 1 kHz carrier signal plotted in the time domain]({{ site.baseurl }}/assets/image/dsbsc/3.png)
+![Message signal and 1 kHz carrier signal plotted in the time domain]({{ site.baseurl }}/assets/image/dsbsc/3.webp){: loading="lazy" decoding="async" width="2360" height="670"}
 
 #### Fourier transform of Message signal
 
 We can observe the frequency range of the message signal clearer in the frequency domain. As shown in figure 2.1.2, the frequencies are around at 4Hz, 60Hz and 100Hz, which represent the frequencies of the message.
 
-![Fourier transform of the message signal, with peaks near 4, 60 and 100 Hz]({{ site.baseurl }}/assets/image/dsbsc/4.png)
+![Fourier transform of the message signal, with peaks near 4, 60 and 100 Hz]({{ site.baseurl }}/assets/image/dsbsc/4.png){: loading="lazy" decoding="async" width="2408" height="340"}
 
 ### Modulation of the Message signal
 
@@ -103,13 +103,13 @@ From the modulated signal, $$x(t)=m(t)\times c(t)$$
 
 $$x(t)= (cos(2\pi100t)-\frac13cos(2\pi60t)+\frac15cos(2\pi4t))\times (cos(2\pi 1000t))$$
 
-![Modulated signal x(t) in the time domain]({{ site.baseurl }}/assets/image/dsbsc/5.png)
+![Modulated signal x(t) in the time domain]({{ site.baseurl }}/assets/image/dsbsc/5.webp){: loading="lazy" decoding="async" width="2604" height="372"}
 
 ### Fourier transform of modulated signal
 
 If we take the Fourier transform of the modulated signal, it is apparent that the carrier signal component is being suppressed, as it isn’t visible in the output signal in frequency domain.
 
-![Fourier transform of the modulated signal, with no visible carrier component]({{ site.baseurl }}/assets/image/dsbsc/6.png)
+![Fourier transform of the modulated signal, with no visible carrier component]({{ site.baseurl }}/assets/image/dsbsc/6.png){: loading="lazy" decoding="async" width="2708" height="372"}
 
 When the spectrum of the output signal is viewed. In figure above we see six peaks, the three peaks below 1kHz are the lower sideband and the three peaks above 1kHz are the upper sideband, but there is no peak at the 1kHz point, which denotes the frequency of the carrier, which has been suppressed.
 
@@ -141,11 +141,11 @@ $$
 \end{align}
 $$
 
-![Magnitude of X(f), the modulated signal in the frequency domain]({{ site.baseurl }}/assets/image/dsbsc/7.png)
+![Magnitude of X(f), the modulated signal in the frequency domain]({{ site.baseurl }}/assets/image/dsbsc/7.webp){: loading="lazy" decoding="async" width="2722" height="356"}
 
 #### Apply Channel Distortion
 
-![Channel characteristic H(f) in the frequency domain]({{ site.baseurl }}/assets/image/dsbsc/8.png)
+![Channel characteristic H(f) in the frequency domain]({{ site.baseurl }}/assets/image/dsbsc/8.png){: loading="lazy" decoding="async" width="2738" height="388"}
 
 Now that both of the channels characteristic and the modulated signal are in the frequency domain, the input-output relationship in frequency domain is given by $$ Y(f) = H(f)X(f) $$.
 
@@ -173,7 +173,7 @@ $$
 
 By multiply H(f), which is given by the channel characteristic equation and shown in figure 3.1.2 i. with X(f), the resulting signal will be Y(f) in the frequency domain
 
-![Distorted signal Y(f) in the frequency domain]({{ site.baseurl }}/assets/image/dsbsc/9.png)
+![Distorted signal Y(f) in the frequency domain]({{ site.baseurl }}/assets/image/dsbsc/9.webp){: loading="lazy" decoding="async" width="2736" height="374"}
 
 ### Conversion to Time Domain
 
@@ -181,7 +181,7 @@ By multiply H(f), which is given by the channel characteristic equation and show
 
 We can take the inverse Fourier transform to the signal Y(f) to get y(t), which is in the time domain again.
 
-![Distorted signal y(t) converted back to the time domain]({{ site.baseurl }}/assets/image/dsbsc/10.png)
+![Distorted signal y(t) converted back to the time domain]({{ site.baseurl }}/assets/image/dsbsc/10.webp){: loading="lazy" decoding="async" width="2738" height="398"}
 
 $$
 \begin{align}
@@ -224,13 +224,13 @@ cos(2\pi 1000t )
 \end{align}
 $$
 
-![Demodulated signal in the time domain]({{ site.baseurl }}/assets/image/dsbsc/11.png)
+![Demodulated signal in the time domain]({{ site.baseurl }}/assets/image/dsbsc/11.webp){: loading="lazy" decoding="async" width="2734" height="394"}
 
 #### Fourier transform of demodulated signal
 
 It is apparent in figure below, that there is 2 batches of frequencies along the frequency spectrum, which the lower frequency batch is the original message, while the higher are the DSB-SC modulated signal’s.
 
-![Fourier transform of the demodulated signal, showing a low and a high frequency band]({{ site.baseurl }}/assets/image/dsbsc/12.png)
+![Fourier transform of the demodulated signal, showing a low and a high frequency band]({{ site.baseurl }}/assets/image/dsbsc/12.png){: loading="lazy" decoding="async" width="2670" height="378"}
 
 ### Low Pass Filter (LPF)
 
@@ -238,7 +238,7 @@ It is apparent in figure below, that there is 2 batches of frequencies along the
 
 This demodulated signal is passed through a low pass filter to form a scaled version of the original message signal and for the signal to pass only the message signal.
 
-![Signal after the low-pass filter in the time domain]({{ site.baseurl }}/assets/image/dsbsc/13.png)
+![Signal after the low-pass filter in the time domain]({{ site.baseurl }}/assets/image/dsbsc/13.png){: loading="lazy" decoding="async" width="2726" height="370"}
 
 #### Characteristic of signal after application of LPF
 
@@ -248,7 +248,7 @@ A low-pass filter or LPF passes signals with a frequency lower than the cutoff f
 
 From the plot of figure below, the remaining batch of frequencies on the frequency spectrum is from only the message signal, hence, the demodulation of the signal.
 
-![Fourier transform after the low-pass filter, with only the message frequencies left]({{ site.baseurl }}/assets/image/dsbsc/14.png)
+![Fourier transform after the low-pass filter, with only the message frequencies left]({{ site.baseurl }}/assets/image/dsbsc/14.png){: loading="lazy" decoding="async" width="2702" height="374"}
 
 ### Output signal result
 
@@ -261,7 +261,7 @@ By comparing the final resulting signal and the original message signal in the t
 - The final resulting signal after modulation, distortion, demodulation and filtration is a scaled and distorted version of the original message signal.
 - The amplitude of the demodulated (final) signal appears to be slightly lower than the amplitude of the original message signal.
 
-![Demodulated signal overlaid on the original message signal in the time domain]({{ site.baseurl }}/assets/image/dsbsc/15.png)
+![Demodulated signal overlaid on the original message signal in the time domain]({{ site.baseurl }}/assets/image/dsbsc/15.png){: loading="lazy" decoding="async" width="2706" height="390"}
 
 #### Original message comparison in frequency domain
 
@@ -270,7 +270,7 @@ And by comparing the final resulting signal and the original message signal in t
 - The amplitude of the demodulated signal has been attenuated and scaled down from the original message signal.
 - However, the distribution of frequencies of the demodulated signal remains the same as the original message, which are around 4, 60 and 100 Hz on the frequency spectrum.
 
-![Spectra of the demodulated signal and the original message signal, overlaid]({{ site.baseurl }}/assets/image/dsbsc/16.png)
+![Spectra of the demodulated signal and the original message signal, overlaid]({{ site.baseurl }}/assets/image/dsbsc/16.png){: loading="lazy" decoding="async" width="2730" height="412"}
 
 ## Conclusions
 

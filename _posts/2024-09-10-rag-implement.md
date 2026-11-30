@@ -40,7 +40,7 @@ After starting up Milvus,
     - The **milvus-minio** container serves ports **9090** and **9091** locally with the default authentication credentials and maps its data to **volumes/minio** in the current folder.
     - The **milvus-standalone** container serves ports **19530** locally with the default settings and maps its data to **volumes/milvus** in the current folder.
 
-![alt text]({{ site.baseurl }}/assets/image/kw-base/milvus-docker.png)
+![Three running Milvus containers: etcd, MinIO and Milvus standalone]({{ site.baseurl }}/assets/image/kw-base/milvus-docker.png){: loading="lazy" decoding="async" width="2048" height="380"}
 
 You can check if the containers are up and running using the following command:
 
@@ -103,7 +103,7 @@ Afterwards, the container can be shown running in the Podman user interface in P
 
 Afterwards, the container can be shown running in the Podman user interface in Podman Desktop. 
 
-![alt text]({{ site.baseurl }}/assets/image/kw-base/podman.png)
+![Podman Desktop showing the Attu container running on port 8000]({{ site.baseurl }}/assets/image/kw-base/podman.png){: loading="lazy" decoding="async" width="2048" height="414"}
 
 Container status as shown in Podman interface
 
@@ -138,7 +138,7 @@ If you run `milvus_standalone.py`, you should get the following response:
 
 Attu should be located in your local host port 8000
 
-![alt text]({{ site.baseurl }}/assets/image/kw-base/attu.png)
+![Attu connection form with fields for the Milvus address and database]({{ site.baseurl }}/assets/image/kw-base/attu.png){: loading="lazy" decoding="async" width="1510" height="1176"}
 
 Click Connect and you should be redirected to the GUI.  Enable Authentication for additional credentials if needed. 
 
@@ -197,27 +197,27 @@ For a more dynamic approach, navigate to the next section, which will be coverin
 
 After logging in, you will be greeted with the main dashboard. From this page, you can navigate to the `Database` tab.
 
-![alt text]({{ site.baseurl }}/assets/image/kw-base/dashboard.png)
+![Attu overview page showing the default database and Milvus system information]({{ site.baseurl }}/assets/image/kw-base/dashboard.png){: loading="lazy" decoding="async" width="1656" height="874"}
 Dashboard of Attu
 
-![alt text]({{ site.baseurl }}/assets/image/kw-base/database.png)
+![Attu Database tab listing the Banking and Movies collections]({{ site.baseurl }}/assets/image/kw-base/database.png){: loading="lazy" decoding="async" width="2048" height="397"}
 Collection Screen
 
 From this tab, you can click the `+ Collection` button to create a new collection. Fill in the informations according to the vector csv that you have generated. (be sure to set the max length of the description field to properly accommodate your data.)
 
-![alt text]({{ site.baseurl }}/assets/image/kw-base/collection.png)
+![Create Collection form in Attu with an Auto ID primary key, a vector field and a description field]({{ site.baseurl }}/assets/image/kw-base/collection.png){: loading="lazy" decoding="async" width="1608" height="1154"}
 
 Once you have created the collection you will have a new collection appears in your defualt database.  Now you can navigate to `Partitions` tab inside your new collection, and click `import data` 
 
-![alt text]({{ site.baseurl }}/assets/image/kw-base/import.png)
+![Import File dialog in Attu for adding a CSV or JSON file to a collection partition]({{ site.baseurl }}/assets/image/kw-base/import.png){: loading="lazy" decoding="async" width="2048" height="1002"}
 
 After that you have to go back to `Overview` tab and click `+ Create Index` . In the pop-up window, name your index, and then set the Metric type to `L2` (Or any metrics that you need to use, which we will discuss this in a later section). Then hit `Create` .
 
-![alt text]({{ site.baseurl }}/assets/image/kw-base/index.png)
+![Create Index dialog in Attu with the metric type set to L2]({{ site.baseurl }}/assets/image/kw-base/index.png){: loading="lazy" decoding="async" width="2048" height="1115"}
 
 Finally, click `unloaded` to load the data as below, this will take a minute. And now the collection is loaded and ready to be use!!!! 🥳
 
-![alt text]({{ site.baseurl }}/assets/image/kw-base/load.png)
+![Attu collection overview showing the test collection as loaded, with 50 entities]({{ site.baseurl }}/assets/image/kw-base/load.png){: loading="lazy" decoding="async" width="1526" height="678"}
 
 
 ### Create Collection Via Code
@@ -356,10 +356,10 @@ collection.load()
 Below are a few pointers for maintaining and monitoring Milvus Database via Attu user interface. 
 
 
-![alt text]({{ site.baseurl }}/assets/image/kw-base/col.png)
+![Attu list of collections with their load status, approximate counts and descriptions]({{ site.baseurl }}/assets/image/kw-base/col.webp){: loading="lazy" decoding="async" width="2048" height="1477"}
 Collections in Database Page
 
-![alt text]({{ site.baseurl }}/assets/image/kw-base/overview.png)
+![Attu overview of one collection, showing its status, schema and an IVF_FLAT index on the embeddings field]({{ site.baseurl }}/assets/image/kw-base/overview.webp){: loading="lazy" decoding="async" width="2048" height="1478"}
 Collection Overview Page
 
 #### **Database Page**
@@ -377,13 +377,13 @@ Collection Overview Page
 
 ### Notes on Primary Key (AutoID vs Unique ID)
 
-![alt text]({{ site.baseurl }}/assets/image/kw-base/autoid.png)
+![Primary key field id of type Int64, marked auto id]({{ site.baseurl }}/assets/image/kw-base/autoid.png){: loading="lazy" decoding="async" width="526" height="148"}
 
 AutoID Enabled
 
 AutoID is an attribute of the primary field that determines whether to enable AutoIncrement for the primary field. The value of AutoID is defined based on a timestamp, allows the primary field to automatically increment
 
-![alt text]({{ site.baseurl }}/assets/image/kw-base/noautoid.png)
+![Primary key field search_uuid of type VarChar, without auto id]({{ site.baseurl }}/assets/image/kw-base/noautoid.png){: loading="lazy" decoding="async" width="516" height="146"}
 
 AutoID Disabled
 

@@ -168,9 +168,9 @@ sns.barplot()
 
 **Crime reported and occurred - by day**
 
-![crime_reported.png]({{ site.baseurl }}/assets/image/crime-data/crime_reported.png)
+![crime_reported.png]({{ site.baseurl }}/assets/image/crime-data/crime_reported.png){: loading="lazy" decoding="async" width="746" height="495"}
 
-![crime_occurred.png]({{ site.baseurl }}/assets/image/crime-data/crime_occurred.png)
+![crime_occurred.png]({{ site.baseurl }}/assets/image/crime-data/crime_occurred.png){: loading="lazy" decoding="async" width="746" height="495"}
 
 We can gather by the 2 graphs that:
 
@@ -181,21 +181,21 @@ We can gather by the 2 graphs that:
 
 There are significantly more crimes occurs during the weekend, yet fewer crimes reported on Saturday and Sunday. The reason is possibly be aligned with the above individual analysis.
 
-![crime_compare.png]({{ site.baseurl }}/assets/image/crime-data/crime_compare.png)
+![crime_compare.png]({{ site.baseurl }}/assets/image/crime-data/crime_compare.png){: loading="lazy" decoding="async" width="746" height="495"}
 
 **Crime reported and occurred- by month**
 
 July and August seems to be the months that have the most crime in term of reported crimes and occurred crimes.
 
-![reported_month.png]({{ site.baseurl }}/assets/image/crime-data/reported_month.png)
+![reported_month.png]({{ site.baseurl }}/assets/image/crime-data/reported_month.png){: loading="lazy" decoding="async" width="746" height="495"}
 
-![occurred_month.png]({{ site.baseurl }}/assets/image/crime-data/occurred_month.png)
+![occurred_month.png]({{ site.baseurl }}/assets/image/crime-data/occurred_month.png){: loading="lazy" decoding="async" width="746" height="495"}
 
 **Comparison of crime reported and occurred - by month**
 
 We can see that months such as January or August, which have 31 days generally have more crimes than the ones with fewer days.
 
-![compare_month.png]({{ site.baseurl }}/assets/image/crime-data/compare_month.png)
+![compare_month.png]({{ site.baseurl }}/assets/image/crime-data/compare_month.png){: loading="lazy" decoding="async" width="746" height="495"}
 
 The last 4 months of the graph have a significant decrease in the number of crimes both reported and occurred, this is because the crime dataset is only up to September, which explains the lack of both reports and occurrences during those months.
 
@@ -207,9 +207,9 @@ For crime reported and occurred by year, I used normal plot, to show a clear inc
 plt.plot()
 ```
 
-![report_year.png]({{ site.baseurl }}/assets/image/crime-data/report_year.png)
+![report_year.png]({{ site.baseurl }}/assets/image/crime-data/report_year.png){: loading="lazy" decoding="async" width="746" height="496"}
 
-![occurred_year.png]({{ site.baseurl }}/assets/image/crime-data/occurred_year.png)
+![occurred_year.png]({{ site.baseurl }}/assets/image/crime-data/occurred_year.png){: loading="lazy" decoding="async" width="746" height="496"}
 
 Both reported and occurred crimes has been significantly increases.
 
@@ -217,7 +217,7 @@ Both reported and occurred crimes has been significantly increases.
 
 The increases of both reported and occurred of the last 3 years are clearly represented in the comparison bar graph below.
 
-![compare_year.png]({{ site.baseurl }}/assets/image/crime-data/compare_year.png)
+![compare_year.png]({{ site.baseurl }}/assets/image/crime-data/compare_year.png){: loading="lazy" decoding="async" width="746" height="496"}
 
 And again, the dataset is only up to date as of September 2017, hence the lack of both crime reported and occurred during the year 2017.
 
@@ -225,9 +225,9 @@ And again, the dataset is only up to date as of September 2017, hence the lack o
 
 For chronologically represent the crimes reported and occurred, I used normal plt.plot().
 
-![chrono_report.png]({{ site.baseurl }}/assets/image/crime-data/chrono_report.png)
+![chrono_report.png]({{ site.baseurl }}/assets/image/crime-data/chrono_report.png){: loading="lazy" decoding="async" width="731" height="496"}
 
-![chrono_occurred.png]({{ site.baseurl }}/assets/image/crime-data/chrono_occurred.png)
+![chrono_occurred.png]({{ site.baseurl }}/assets/image/crime-data/chrono_occurred.png){: loading="lazy" decoding="async" width="737" height="496"}
 
 There is an upward trend of increasing crime reported over the last 3 years, proves the correlation to the last point. Which again, causes by the limitation of the dataset, which only contains data up to September 2017.
 
@@ -237,9 +237,9 @@ The spikes within crime occurrence dates within each years is an unknown date of
 
 Again, I used the plt.plot() for a clear visualization of the trends in the following graphs.
 
-![my_report.png]({{ site.baseurl }}/assets/image/crime-data/my_report.png)
+![my_report.png]({{ site.baseurl }}/assets/image/crime-data/my_report.png){: loading="lazy" decoding="async" width="745" height="496"}
 
-![my_occ.png]({{ site.baseurl }}/assets/image/crime-data/my_occ.png)
+![my_occ.png]({{ site.baseurl }}/assets/image/crime-data/my_occ.png){: loading="lazy" decoding="async" width="745" height="496"}
 
 We then see the upward trend again for the last 3 years, which correlate to the graph in the last section.
 
@@ -249,9 +249,9 @@ And the sudden sharp decrease at the end attributes to the limitation of the dat
 
 Below graphs are visualizations of crimes that occurs through out the day, and the right graph is from investigate by hour.
 
-![crime_day.png]({{ site.baseurl }}/assets/image/crime-data/crime_day.png)
+![crime_day.png]({{ site.baseurl }}/assets/image/crime-data/crime_day.png){: loading="lazy" decoding="async" width="743" height="496"}
 
-![crime_hour.png]({{ site.baseurl }}/assets/image/crime-data/crime_hour.png)
+![crime_hour.png]({{ site.baseurl }}/assets/image/crime-data/crime_hour.png){: loading="lazy" decoding="async" width="749" height="496"}
 
 We can see clearly that both of the graphs suggested that there is a surge of crimes occurring at 12PM, which is an interesting point for investigation.
 
@@ -263,7 +263,7 @@ All the date time related findings that we have observed so far, mostly is bound
 
 For this section, a bar plot would be most optimal to visualize the crimes that has occurred in each area.
 
-![crime_area.png]({{ site.baseurl }}/assets/image/crime-data/crime_area.png)
+![crime_area.png]({{ site.baseurl }}/assets/image/crime-data/crime_area.png){: loading="lazy" decoding="async" width="750" height="537"}
 
 There are twice as much crimes in the 77th Street Area than Hollenbeck, which is interesting because of the population and square miles ratio.
 
@@ -276,7 +276,7 @@ This will also be further investigate in the further section (section 4.5).
 
 **3.3.1 Crime Codes**
 
-![crime_code.png]({{ site.baseurl }}/assets/image/crime-data/crime_code.png)
+![crime_code.png]({{ site.baseurl }}/assets/image/crime-data/crime_code.png){: loading="lazy" decoding="async" width="1071" height="496"}
 
 Battery leads the crime chart with a difference of at least 10% from the next crimes, Burglary from Vehicle & Stolen Vehicle.
 
@@ -286,7 +286,7 @@ This is just the first top 20 crimes that has been committed.
 
 The word "modus operandi" is a Latin term that refers to a person's or a group's usual mode of operation, which is recognizable as a pattern. A modus operandi (abbreviated "M.O.") is a term used to describe criminal behavior and is frequently utilized by professionals to avoid future crimes. Modi operandi can evolve throughout time, particularly in response to new experiences and shifting values.
 
-![crime_mo.png]({{ site.baseurl }}/assets/image/crime-data/crime_mo.png)
+![crime_mo.png]({{ site.baseurl }}/assets/image/crime-data/crime_mo.png){: loading="lazy" decoding="async" width="746" height="525"}
 
 Notable codes:
 
@@ -311,7 +311,7 @@ Basic information about victim’s age can be gathered as below:
 | 3rd Quartile | 48.000000 |
 | Max |  99.000000 |
 
-![vic_age.png]({{ site.baseurl }}/assets/image/crime-data/vic_age.png)
+![vic_age.png]({{ site.baseurl }}/assets/image/crime-data/vic_age.png){: loading="lazy" decoding="async" width="737" height="496"}
 
 Mean of the victims are 35, and is supported by a median of 34.
 
@@ -329,7 +329,7 @@ I use pie chart to visualize the data in this case:
 
 The sex of the victim are distributed as 51.4% being male, 46.9% being women, and 1.7% of other
 
-![vic_sex.png]({{ site.baseurl }}/assets/image/crime-data/vic_sex.png)
+![vic_sex.png]({{ site.baseurl }}/assets/image/crime-data/vic_sex.png){: loading="lazy" decoding="async" width="431" height="282"}
 
 **3.4.3 Victim Descent**
 
@@ -346,13 +346,13 @@ Victims_bg = {
 crime["Victim Descent"] = crime["Victim Descent"].map(Victims_bg)
 ```
 
-![vic_des.png]({{ site.baseurl }}/assets/image/crime-data/vic_des.png)
+![vic_des.png]({{ site.baseurl }}/assets/image/crime-data/vic_des.png){: loading="lazy" decoding="async" width="868" height="496"}
 
 Hispanic/ Latin/ Mexican has been the crime victims of the most crime. While there are 7000 Korean crime victims and only 2000 Filipino crime victims in the last 5 years.
 
 ### 3.5 Premise Description
 
-![prem_desc.png]({{ site.baseurl }}/assets/image/crime-data/prem_desc.png)
+![prem_desc.png]({{ site.baseurl }}/assets/image/crime-data/prem_desc.png){: loading="lazy" decoding="async" width="965" height="496"}
 
 The top premise for crime committed is on the street and the runner-up is the single family dwelling. More analysis will be done in section 4.3.
 
@@ -369,17 +369,17 @@ There are 1509560 missing values.
 
 We can assume that missing weapon values (Na) are either true missing, or no weapon was used.
 
-![weapon_desc.png]({{ site.baseurl }}/assets/image/crime-data/weapon_desc.png)
+![weapon_desc.png]({{ site.baseurl }}/assets/image/crime-data/weapon_desc.png){: loading="lazy" decoding="async" width="975" height="496"}
 
 ### 3.7 Status Description
 
-![stat_desc.png]({{ site.baseurl }}/assets/image/crime-data/stat_desc.png)
+![stat_desc.png]({{ site.baseurl }}/assets/image/crime-data/stat_desc.png){: loading="lazy" decoding="async" width="768" height="496"}
 
 From the visualization above, we can investigate that there are over 6 times more of the ongoing investigations than adult arrests.
 
 ### 3.8 Crime Code
 
-![crime_code_code.png]({{ site.baseurl }}/assets/image/crime-data/crime_code_code.png)
+![crime_code_code.png]({{ site.baseurl }}/assets/image/crime-data/crime_code_code.png){: loading="lazy" decoding="async" width="748" height="527"}
 
 The most prominent crime is crime code 624, which is Battery and Simple Assault. And the follow up is crime code 510, which can be explain as Vehicles related crime. Both of the crimes are very likely to occur in real life.
 
@@ -414,7 +414,7 @@ First we group the crime code description and the gender of the victim.
 
 The visualization can be observe below:
 
-![vic_sex_crime.png]({{ site.baseurl }}/assets/image/crime-data/vic_sex_crime.png)
+![vic_sex_crime.png]({{ site.baseurl }}/assets/image/crime-data/vic_sex_crime.png){: loading="lazy" decoding="async" width="1163" height="708"}
 
 From the visualization, we can gather that:
 
@@ -441,7 +441,7 @@ cc_gender = crime.groupby(["Hour Occurred", "Guns Only"]).size().reset_index(nam
 | 46 | 23 | HAND GUN | 1837 |
 | 47 | 23 | SEMI-AUTOMATIC PISTOL | 711 |
 
-![gun_crime.png]({{ site.baseurl }}/assets/image/crime-data/gun_crime.png)
+![gun_crime.png]({{ site.baseurl }}/assets/image/crime-data/gun_crime.png){: loading="lazy" decoding="async" width="1246" height="365"}
 
 From the visualization above, we can observe that firearm activities generally occur at night, between 7pm and before midnight, from both handgun and semi-automatic pistols.
 
@@ -458,7 +458,7 @@ Top 5 premises
 
 **Hours of occurrence**
 
-![top_prem.png]({{ site.baseurl }}/assets/image/crime-data/top_prem.png)
+![top_prem.png]({{ site.baseurl }}/assets/image/crime-data/top_prem.png){: loading="lazy" decoding="async" width="1169" height="590"}
 
 From the visualization above, we gather that:
 
@@ -467,7 +467,7 @@ From the visualization above, we gather that:
 
 **Type of crime**
 
-![prem_type.png]({{ site.baseurl }}/assets/image/crime-data/prem_type.png)
+![prem_type.png]({{ site.baseurl }}/assets/image/crime-data/prem_type.png){: loading="lazy" decoding="async" width="1472" height="582"}
 
 It is interesting to see that with the same amount of intimate partner sexual assault in multi-units and single family dwelling, the difference in identity theft and burglary is so significant.
 
@@ -485,31 +485,31 @@ It is easier to explore the data according to juvenile criteria by focusing on t
 
 First off, we can explore the age distribution of the victims of juvenile crimes for some basic understanding, and finding patterns.
 
-![juv_vic_age.png]({{ site.baseurl }}/assets/image/crime-data/juv_vic_age.png)
+![juv_vic_age.png]({{ site.baseurl }}/assets/image/crime-data/juv_vic_age.png){: loading="lazy" decoding="async" width="727" height="496"}
 
 From the distribution graph above, we can observe that the Victim of the juvenile offenders tends to be between 10 to 20 years old.
 
 Next, we would like to explore what crimes does the juvenile arrests committed. By plotting top 10 types of crime committed by a juvenile below.
 
-![juv_what.png]({{ site.baseurl }}/assets/image/crime-data/juv_what.png)
+![juv_what.png]({{ site.baseurl }}/assets/image/crime-data/juv_what.png){: loading="lazy" decoding="async" width="1058" height="496"}
 
 Battery and simple assault takes the lead to be the top type of crime juvenile arrest committed. Which on the contrary to the expected crime, which is vandalism or shoplifting. Which the data tells us that kids at younger age can lean towards violence. This might comes from several factors such as family, environment, influences of other media.
 
 Now we have a basic understanding of the victims and the crime that committed by juvenile arrests. We would then like to explore more on the premise of the juvenile crime itself.
 
-![juv_where.png]({{ site.baseurl }}/assets/image/crime-data/juv_where.png)
+![juv_where.png]({{ site.baseurl }}/assets/image/crime-data/juv_where.png){: loading="lazy" decoding="async" width="962" height="496"}
 
 It's difficult to say if single-family households have more children than multi-unit dwellings, or whether children in single-family dwellings are more likely to commit crimes than children in multi-unit dwellings. Whichever the case is, there is another surprising observation which can be depicted from the graph, which is: there are nearly equal amounts of juvenile crimes committed on the street as in a single family dwelling.
 
 Lastly, we can explore the date and time of when the juvenile arrests committed the crime. First off, we are going to observe the crime by day of the week below.
 
-![juv_when_day.png]({{ site.baseurl }}/assets/image/crime-data/juv_when_day.png)
+![juv_when_day.png]({{ site.baseurl }}/assets/image/crime-data/juv_when_day.png){: loading="lazy" decoding="async" width="730" height="495"}
 
 The most prominent take-away from the graph is that the crimes occur on weekdays since most juveniles are spending time with their family on the weekends.
 
 Now we can observe the juvenile crime by the hour.
 
-![Juv_when_hour.png]({{ site.baseurl }}/assets/image/crime-data/Juv_when_hour.png)
+![Juv_when_hour.png]({{ site.baseurl }}/assets/image/crime-data/Juv_when_hour.png){: loading="lazy" decoding="async" width="736" height="496"}
 
 The take-away here is that juvenile crimes peaked between 12PM and 4 PM, which is also a school lunch hour, with the peak being at 3PM, as the time right after the school ends
 
@@ -527,7 +527,7 @@ crime["Dang and Safe Area"] = crime["Area Name"][(crime["Area Name"] == "77th St
 areahour = crime.groupby(["Dang and Safe Area", "Hour Occurred"]).size().reset_index(name="Count")
 ```
 
-![danger_safe.png]({{ site.baseurl }}/assets/image/crime-data/danger_safe.png)
+![danger_safe.png]({{ site.baseurl }}/assets/image/crime-data/danger_safe.png){: loading="lazy" decoding="async" width="730" height="496"}
 
 Hollenbeck has 13150 population per square mile
 
@@ -552,13 +552,13 @@ ccpremnoon = crimenoon.groupby(["Crime Code Description", "Premise Description"]
 ccpremise = ccpremnoon.pivot("Crime Code Description", "Premise Description", "Count")
 ```
 
-![what12_prem.png]({{ site.baseurl }}/assets/image/crime-data/what12_prem.png)
+![what12_prem.png]({{ site.baseurl }}/assets/image/crime-data/what12_prem.png){: loading="lazy" decoding="async" width="836" height="564"}
 
 From the heatmap above, we can make an observation that around 12PM, nearly 30,000 people are victims of identity theft. This might be explained by the fact that on a usual identity theft’s work day, they would wake up at noon and begin the stealing of identities. Another equally possible explanation could be that, it is near impossible to know when identity theft occurs, so 12PM is the default rounding time for the crime.
 
 So if we remove the theft of identity, we could possibly find other interesting correlations and insights about the 12PM surge.
 
-![what12_remove.png]({{ site.baseurl }}/assets/image/crime-data/what12_remove.png)
+![what12_remove.png]({{ site.baseurl }}/assets/image/crime-data/what12_remove.png){: loading="lazy" decoding="async" width="830" height="564"}
 
 Excluding identity theft, we can observe the rest of the crime, more specifically, in a single dwelling house, since it is obvious from the diagram that it, along with identity theft is the top contender contributing the crime surge at 12PM.
 
@@ -577,7 +577,7 @@ identheftvic = identheftvic[["Victim Gender", "Victim Age"]]
 identheftvic = identheftvic.dropna()
 ```
 
-![id_theft.png]({{ site.baseurl }}/assets/image/crime-data/id_theft.png)
+![id_theft.png]({{ site.baseurl }}/assets/image/crime-data/id_theft.png){: loading="lazy" decoding="async" width="724" height="496"}
 
 From the box plot above, we can observe that the distribution of the victims of identity theft are equally distributed regarding the age and gender of the victim. And this observation suggested that the criminals might be able to track their identity theft victim, regarding gender and age, in order to choose their next target without raising too much suspicion.
 
@@ -597,7 +597,7 @@ df = pd.DataFrame({
 monrepoccclean = df.set_index("Month").stack().reset_index().rename(columns={"level_1" : "Variable", 0 : "Crime"})
 ```
 
-![crime_by_month.png]({{ site.baseurl }}/assets/image/crime-data/crime_by_month.png)
+![crime_by_month.png]({{ site.baseurl }}/assets/image/crime-data/crime_by_month.png){: loading="lazy" decoding="async" width="854" height="658"}
 
 We can observe from the comparison bar graph above, with the exception of missing data from September to December 2017, the monthly distribution of crimes reported and occurrence is equal, which also proves our stance above that with months with 31 days having more than those with 30 or 28 days.
 
@@ -641,14 +641,14 @@ Linear regression attempts to model the relationship between two variables by fi
 Weight coefficients:  [[-74.93706294]]
 y-axis intercept:  [10598.09090909]
 
-![ML_auto_day.png]({{ site.baseurl }}/assets/image/crime-data/ML_auto_day.png)
+![ML_auto_day.png]({{ site.baseurl }}/assets/image/crime-data/ML_auto_day.png){: loading="lazy" decoding="async" width="738" height="482"}
 
 **By Month**
 
 Weight coefficients:  [[175.28571429]]
 y-axis intercept:  [16807.28571429]
 
-![ML_auto_mon.png]({{ site.baseurl }}/assets/image/crime-data/ML_auto_mon.png)
+![ML_auto_mon.png]({{ site.baseurl }}/assets/image/crime-data/ML_auto_mon.png){: loading="lazy" decoding="async" width="738" height="482"}
 
 ### 5.2 Linear Regression - Robbery
 
@@ -662,14 +662,14 @@ y-axis intercept:  [16807.28571429]
 Weight coefficients:  [[77.82142857]]
 y-axis intercept:  [8826.82142857]
 
-![ML_rob_day.png]({{ site.baseurl }}/assets/image/crime-data/ML_rob_day.png)
+![ML_rob_day.png]({{ site.baseurl }}/assets/image/crime-data/ML_rob_day.png){: loading="lazy" decoding="async" width="732" height="482"}
 
 **By Month**
 
 Weight coefficients:  [[-37.13986014]]
 y-axis intercept:  [5526.57575758]
 
-![ML_rob_mon.png]({{ site.baseurl }}/assets/image/crime-data/ML_rob_mon.png)
+![ML_rob_mon.png]({{ site.baseurl }}/assets/image/crime-data/ML_rob_mon.png){: loading="lazy" decoding="async" width="732" height="482"}
 
 ### 5.3 Logistic Regression Classifier
 
@@ -732,7 +732,7 @@ Best Parameter = {'C': 1}
 
 Best Score = 0.7363267731217805
 
-![Untitled]({{ site.baseurl }}/assets/image/crime-data/Untitled.png)
+![Classification report: precision, recall and F1 per crime code, with 0.74 overall accuracy]({{ site.baseurl }}/assets/image/crime-data/Untitled.png){: loading="lazy" decoding="async" width="431" height="795"}
 
 ### 5.6 K-Nearest Neighbor
 
@@ -777,7 +777,7 @@ k: 15, Train/Test Score: 0.741/0.729
 k: 17, Train/Test Score: 0.740/0.730
 k: 19, Train/Test Score: 0.740/0.730
 
-![ML_knn.png]({{ site.baseurl }}/assets/image/crime-data/ML_knn.png)
+![ML_knn.png]({{ site.baseurl }}/assets/image/crime-data/ML_knn.png){: loading="lazy" decoding="async" width="729" height="482"}
 
 From the graph, we can observe that when K = 17, both the testing and the training score becomes stable.
 

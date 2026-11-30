@@ -50,7 +50,7 @@ A dataset contract blocks downstream writes if checks fail (fail-fast).
 - Airflow is **not** used as a streaming runtime (no long-running streaming tasks in Airflow).
 - Object storage is not used as “one event = one file”; streaming uses **micro-batch landing** to avoid small-files hell.
 
-![alt text]({{ site.baseurl }}/assets/image/data-platform/data.png)
+![Diagram: batch data (eDNA, biodiversity occurrences, model outputs) and streaming marine sensor data both feed an orchestrator, then a downstream pipeline]({{ site.baseurl }}/assets/image/data-platform/data.webp){: loading="lazy" decoding="async" width="4134" height="2212"}
 
 ---
 
@@ -103,7 +103,7 @@ A dataset contract blocks downstream writes if checks fail (fail-fast).
 
 ### Object storage (MinIO)
 
-![alt text]({{ site.baseurl }}/assets/image/data-platform/s3.png)
+![Object store browser listing Parquet files for an Iceberg table in the warehouse bucket]({{ site.baseurl }}/assets/image/data-platform/s3.webp){: loading="lazy" decoding="async" width="4572" height="2220"}
 
 #### Bucket: `raw`
 
@@ -151,7 +151,7 @@ Airflow Postgres is internal-only unless explicitly exposed (optional mapping `5
 
 ## Batch MVP: Raw → Contract validation → Iceberg Bronze
 
-![alt text]({{ site.baseurl }}/assets/image/data-platform/airflow.png)
+![Airflow showing two DAGs and the four-task graph of the raw-to-Iceberg-Bronze pipeline, with every task in the selected run successful]({{ site.baseurl }}/assets/image/data-platform/airflow.webp){: loading="lazy" decoding="async" width="5048" height="1962"}
 
 ### Batch mode characteristics
 
@@ -211,7 +211,7 @@ Validates dataset-level rules:
 
 ## Streaming MVP: Kafka transport + micro-batch landing
 
-![alt text]({{ site.baseurl }}/assets/image/data-platform/stream.png)
+![Messages in the sensor.readings.v1 topic, with an arrow to the sensor_sink_v1 consumer group that reads them]({{ site.baseurl }}/assets/image/data-platform/stream.webp){: loading="lazy" decoding="async" width="5026" height="2086"}
 
 ### Streaming vs micro-batch (clarification)
 
@@ -256,7 +256,7 @@ Grafana reads from metrics-db, so dashboards update immediately when the consume
 
 ## Monitoring MVP: Grafana dashboards backed by metrics Postgres
 
-![alt text]({{ site.baseurl }}/assets/image/data-platform/dash.png)
+![Grafana dashboard for two Onagawa stations: latest readings, temperature, salinity, depth, data staleness and ingest rate]({{ site.baseurl }}/assets/image/data-platform/dash.webp){: loading="lazy" decoding="async" width="4086" height="1960"}
 
 ### What Grafana is used for (domain monitoring)
 
@@ -269,9 +269,9 @@ Not system metrics. It shows marine monitoring signals:
 
 ---
 
-# Full platform architecture (batch + streaming + stores)
+## Full platform architecture (batch + streaming + stores)
 
-![alt text]({{ site.baseurl }}/assets/image/data-platform/architecture.png)
+![Architecture diagram connecting the streaming, control, storage, batch compute and marine monitoring parts of the platform]({{ site.baseurl }}/assets/image/data-platform/architecture.webp){: loading="lazy" decoding="async" width="4072" height="2618"}
 
 ```mermaid
 flowchart TB
@@ -333,9 +333,9 @@ flowchart TB
 
 ---
 
-## ER diagram (entities + relationships + storage placement)
+### ER diagram (entities + relationships + storage placement)
 
-![alt text]({{ site.baseurl }}/assets/image/data-platform/er.png)
+![Entity-relationship diagram of the platform, covering Airflow, batch and streaming inputs, storage, data contracts and metrics]({{ site.baseurl }}/assets/image/data-platform/er.webp){: loading="lazy" decoding="async" width="4957" height="1586"}
 
 ```mermaid
 erDiagram
@@ -401,11 +401,11 @@ erDiagram
 
 ---
 
-# Runbook (how to operate it)
+## Runbook (how to operate it)
 
 Here’s a **repo layout section** you can paste into the weblog post. I’m using a layout consistent with what we’ve been building (Airflow + compose + streaming + contracts). Adjust folder names if yours differ.
 
-## Repository layout (what lives where)
+### Repository layout (what lives where)
 
 This repo is structured so each platform capability is a clear module: orchestration, infrastructure, contracts, and streaming.
 
@@ -450,7 +450,7 @@ repo/
 └─ README.md                           # architecture summary + runbook commands
 ```
 
-### How these modules map to the platform
+#### How these modules map to the platform
 
 - `infra/compose/` = local infrastructure (Podman Compose), storage, monitoring, networking
 - `airflow/dags/` = batch orchestration + lakehouse writes (Spark + Iceberg)
@@ -458,21 +458,21 @@ repo/
 - `streaming/` = streaming ingestion plane (Redpanda producer/consumer)
 - `grafana/` provisioning = reproducible dashboards (no click-ops required)
 
-## Start the stack
+### Start the stack
 
 ```bash
 cd infra/compose
 podman-compose up -d
 ```
 
-## Start streaming (producer + consumer)
+### Start streaming (producer + consumer)
 
 ```bash
 cd infra/compose
 podman-compose up -d stream_producer stream_consumer
 ```
 
-## Pause streaming
+### Pause streaming
 
 Stop producer (no new data):
 
@@ -492,7 +492,7 @@ Resume:
 podman-compose start stream_producer stream_consumer
 ```
 
-## Verify streaming writes
+### Verify streaming writes
 
 - MinIO bucket `raw` should contain `raw/stream/sensor_readings/.../data.jsonl`
 - Metrics DB:
@@ -504,7 +504,7 @@ psql "host=localhost port=5433 dbname=marine_metrics user=metrics password=metri
 
 ---
 
-# Current limitations (known and intentional)
+## Current limitations (known and intentional)
 
 1. Streaming data is not yet compacted into Iceberg tables.
 
@@ -514,9 +514,9 @@ psql "host=localhost port=5433 dbname=marine_metrics user=metrics password=metri
 
 ---
 
-# Next MVP steps (recommended roadmap)
+## Next MVP steps (recommended roadmap)
 
-## Next step 1 — Stream → Iceberg Bronze for sensor observations
+### Next step 1 — Stream → Iceberg Bronze for sensor observations
 
 Add a batch compaction job (Airflow scheduled hourly/daily):
 
@@ -525,7 +525,7 @@ Add a batch compaction job (Airflow scheduled hourly/daily):
 - write to Iceberg: `lakehouse.bronze.sensor_obs`
 - optionally build Silver aggregates (downsampled hourly means, anomaly flags)
 
-## Next step 2 — Formalize “contract-first ingestion” for streaming
+### Next step 2 — Formalize “contract-first ingestion” for streaming
 
 Add `StreamContract` (schema + ranges + required fields) enforced in the consumer:
 
@@ -533,7 +533,7 @@ Add `StreamContract` (schema + ranges + required fields) enforced in the consume
 - route invalid events to a quarantine prefix
 - commit offsets only after durable write (already done conceptually)
 
-## Next step 3 — Governance & lineage
+### Next step 3 — Governance & lineage
 
 Introduce OpenLineage/Marquez to visualize:
 
@@ -542,7 +542,7 @@ Introduce OpenLineage/Marquez to visualize:
 
 ---
 
-## Final notes
+### Final notes
 
 This platform is a local-first “cloud replica” that already supports:
 

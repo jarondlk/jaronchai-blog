@@ -40,18 +40,18 @@ Passive Infrared Sensors (PIR sensors) do not need an infrared source to operate
 
 Let's understand the anatomy of the PIR sensor module that we will be using to build our surveillance system. We use the readily available HC- SR501 PIR Sensor module. Refer to the figure below:
 
-![PIR]({{ site.baseurl }}/assets/image/iot-rpi/dome.png)
+![PIR]({{ site.baseurl }}/assets/image/iot-rpi/dome.webp){: loading="lazy" decoding="async" width="1118" height="840"}
 
 The preceding picture shows the top view of the PIR module with a dome-shaped fresnel lens mounted on it. This lens helps to focus infrared radiation.
 
 Inside this fresnel lens, there is a pyroelectric sensor, which detects the IR radiation, which shows a picture of the pyroelectric sensor enclosed in a metal body with a rectangular crystal in the center:
 
-![PIR]({{ site.baseurl }}/assets/image/iot-rpi/inpir.png)
+![PIR]({{ site.baseurl }}/assets/image/iot-rpi/inpir.webp){: loading="lazy" decoding="async" width="1098" height="610"}
 
 Along with the pyroelectric sensor, supporting circuitry is situated on the
 other side of the module,
 
-![PIR]({{ site.baseurl }}/assets/image/iot-rpi/circuit-pir.png)
+![PIR]({{ site.baseurl }}/assets/image/iot-rpi/circuit-pir.webp){: loading="lazy" decoding="async" width="1234" height="898"}
 
 The supporting circuitry has a few important components that play a major role in the operation of the PIR sensor module:
 
@@ -75,7 +75,7 @@ The supporting circuitry has a few important components that play a major role i
 
 Until now, we have discussed the anatomy of the PIR sensor module. Let's understand how the PIR sensor actually works. A PIR sensor has two slots and each slot detects infrared radiation separately. Here, each slot is made up of IR-sensitive material:
 
-![PIR]({{ site.baseurl }}/assets/image/iot-rpi/dog.png)
+![PIR]({{ site.baseurl }}/assets/image/iot-rpi/dog.webp){: loading="lazy" decoding="async" width="1222" height="762"}
 
 When there is no movement in front of the sensor, it remains in the idle
 state and both Slot 1 and Slot 2 detect the same amount of infrared radia- tion. When a warm body like that of a human or an animal passes by the detecting area, the IR radiation from the body is first detected by Slot 1 of the PIR sensor, which results in a positive differential change between two slots. And when the body leaves the detecting area, the IR radiation is detected by Slot 2, which results in a negative differential change be- tween the two slots. The combination of this positive and negative differ- ential change results in the output signal at the PIR sensor, which is being read out through I/O pins.
@@ -86,7 +86,7 @@ Any security surveillance system is incomplete without the digital eyes of a cam
 
 In our use case, we will use the Raspberry Pi camera module, which is an add-on accessory provided by the Raspberry Pi foundation itself.
 
-![PIR]({{ site.baseurl }}/assets/image/iot-rpi/cam.png)
+![PIR]({{ site.baseurl }}/assets/image/iot-rpi/cam.webp){: loading="lazy" decoding="async" width="1204" height="744"}
 
 This camera module can be easily interfaced with the Raspberry Pi's dedicated CSI camera port. This camera has a ribbon cable that attaches the camera to Pi. Refer to the official video by the Raspberry Pi foundation to install the camera on the Pi correctly. The following is the video [link][link].
 
