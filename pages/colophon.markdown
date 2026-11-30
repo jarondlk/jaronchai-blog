@@ -110,7 +110,7 @@ permalink: /colophon/
         </li>
         <li>
           <span class="palette-swatch" style="--swatch: #56B4E9"></span>
-          <div><strong>Baby blue</strong> <code>#56B4E9</code><p>lines, underlines, highlights (decorative only)</p></div>
+          <div><strong>Baby blue</strong> <code>#56B4E9</code><p>brand colour: header band, link underlines, active states, year breaks (never text on light)</p></div>
         </li>
         <li>
           <span class="palette-swatch" style="--swatch: #dceff8"></span>

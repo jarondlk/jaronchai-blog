@@ -2074,3 +2074,82 @@ code {
   color: var(--text);
   text-decoration-color: var(--accent-ink);
 }
+
+// ===========================================================================
+// BRAND COLOUR (2026-11)
+// Baby blue (--accent, #56B4E9) is the site's signature. It appears as line
+// and fill — the header band, link underlines, active states, year breaks,
+// quote bars, list markers, text selection — and never as text on a light
+// background (2.2:1). Text that must be blue uses --accent-ink.
+// ===========================================================================
+
+.site-header {
+  border-top: 4px solid var(--accent);
+}
+
+// Links: a solid baby-blue underline; hover deepens it to ink.
+a,
+.talk-link,
+.home-brief dd a,
+.talk-event-link,
+.footer-underline {
+  text-decoration-line: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 1.5px;
+}
+
+a:hover,
+.talk-link:hover,
+.home-brief dd a:hover,
+.talk-event-link:hover,
+.footer-underline:hover {
+  text-decoration-line: underline;
+  text-decoration-color: var(--text);
+}
+
+.sitemap-copy a,
+.asset-copy a,
+.about-links a,
+.resume-links a {
+  border-bottom: 1.5px solid var(--accent);
+}
+
+.sitemap-copy a:hover,
+.asset-copy a:hover,
+.about-links a:hover,
+.resume-links a:hover {
+  border-bottom-color: var(--text);
+}
+
+// Current page and selected filter carry the strongest blue.
+.site-nav .page-link[aria-current="page"],
+.tag-chip[aria-pressed="true"] {
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+}
+
+// Year breaks on Talks and Writings.
+.record-year,
+.weblog-year {
+  border-top: 2px solid var(--accent);
+}
+
+// Inside posts.
+.prose blockquote {
+  border-left: 3px solid var(--accent);
+}
+
+.prose li::marker {
+  color: var(--accent);
+}
+
+// The site name is a wordmark, not an inline link.
+.site-title,
+.site-title:hover {
+  text-decoration: none;
+}
+
+// Anchor the home sidebar with the brand colour.
+.home-brief {
+  border-top: 3px solid var(--accent);
+}
