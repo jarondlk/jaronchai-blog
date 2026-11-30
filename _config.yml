@@ -43,9 +43,6 @@ show_excerpts: false
 
 author: Jaronchai Dilokkalayakul
 
-disqus:
-  shortname: jaronchai-blog
-
 # Build settings
 theme: minima
 plugins:

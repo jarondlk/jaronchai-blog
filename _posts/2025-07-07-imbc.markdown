@@ -3,7 +3,6 @@ layout: post
 title:  "IMBC 2025 talk: slides and companion notes"
 date:   2025-07-07 07:00:00 +0700
 tags: project
-comments: True
 project: true
 ---
 

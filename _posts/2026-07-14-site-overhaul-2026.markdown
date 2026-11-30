@@ -3,7 +3,6 @@ layout: post
 title:  "Site Overhaul 2026"
 date:   2026-07-14 07:00:00 +0900
 tags: site design portfolio
-comments: true
 featured: false
 ---
 

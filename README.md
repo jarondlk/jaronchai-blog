@@ -33,7 +33,7 @@ make serve PORT=4000
 - `_posts/`: published writing posts, project writeups, and older archive entries kept in the main writing collection.
 - `_data/talks.yml`: structured talk metadata used by the homepage and talks page.
 - `_layouts/`: default, page, and post layouts.
-- `_includes/`: reusable Liquid fragments for the document head, navigation, footer, analytics, and comments.
+- `_includes/`: reusable Liquid fragments for the document head, navigation, footer, analytics, and talk records.
 - `_sass/` and `assets/main.scss`: Minima overrides and site styling.
 - `assets/`: images, PDFs, talks, documents, and static files.
 
