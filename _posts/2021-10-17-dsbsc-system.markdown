@@ -6,6 +6,7 @@ tags: project matlab communication
 project: false
 emoji: 📶
 math: true
+description: "Designing a double-sideband suppressed-carrier (DSB-SC) system in MATLAB, covering modulation, channel distortion, demodulation and low-pass filtering."
 ---
 
 A double-sideband suppressed-carrier communication system design project. The design in this project are presented in three major parts, which are modulation, distortion and demodulation of the signal. The project can also be 

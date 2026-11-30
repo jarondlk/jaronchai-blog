@@ -5,6 +5,7 @@ date:   2026-02-16 07:00:00 +0700
 tags: data-engineering lakehouse iceberg airflow spark minio podman streaming kafka redpanda grafana marine-biology
 project: true
 featured: true
+description: "A local-first data platform prototype for marine biology with batch and streaming ingestion, an Apache Iceberg lakehouse, data contracts and Grafana monitoring."
 ---
 
 I built a **local-first** marine biology data platform prototype that mirrors a cloud-style architecture, but runs entirely on one machine using **Podman Compose**. It supports:

@@ -4,6 +4,7 @@ title:  "Let's Build a Simple Raspberry-pi Surveillance System"
 date:   2022-10-03 00:00:00 +0700
 tags: project python iot
 project: false
+description: "Build a Raspberry Pi security system with an infrared sensor and camera that sounds an alarm, records intruders and emails the footage."
 ---
 
 Let's build a security monitoring system that will watch over your house, business, garage, or any other property while you're away. If someone enters your property without permission, it will sound an alarm, capture photos and videos of the intruders, and email them to you.

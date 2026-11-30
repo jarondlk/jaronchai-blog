@@ -2,6 +2,7 @@
 layout: page
 title: Writings
 permalink: /writings/
+description: "Jaronchai Dilokkalayakul's master's thesis, project write-ups and technical notes on data platforms, machine learning and vector search."
 ---
 
 <!-- <p class="page-intro">

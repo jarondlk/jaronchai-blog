@@ -3,6 +3,7 @@ layout: post
 title:  "Notion Essential Certification: What to Expect?"
 date:   2023-01-25 07:00:00 +0700
 tags: productivity notion
+description: "What to expect from the Notion Essentials certification exam, including the main areas it covers."
 ---
 
 

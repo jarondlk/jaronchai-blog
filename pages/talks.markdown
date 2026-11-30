@@ -2,6 +2,7 @@
 layout: page
 title: Talks
 permalink: /talks/
+description: "Conference talks and posters by Jaronchai Dilokkalayakul on LLMs, biodiversity monitoring, marine data integration and plankton classification."
 ---
 
 {% assign talks_sorted = site.data.talks | sort: "date" | reverse %}

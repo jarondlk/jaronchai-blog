@@ -3,6 +3,7 @@ layout: post
 title:  "Building LLM + RAG search with Milvus: a walkthrough"
 date:   2024-09-10 07:00:00 +0700
 featured: true
+description: "Set up Milvus and Attu, create and index collections, insert, update and delete data, then run semantic vector searches and scalar queries."
 ---
 
 Quick notes on my device specifications
@@ -142,9 +143,9 @@ Attu should be located in your local host port 8000
 
 Click Connect and you should be redirected to the GUI.  Enable Authentication for additional credentials if needed. 
 
-# Connection
+## Connection
 
-## Establish Connection to Milvus
+### Establish Connection to Milvus
 
 <aside>
 💡

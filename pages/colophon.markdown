@@ -2,6 +2,8 @@
 layout: page
 title: Colophon
 permalink: /colophon/
+description: "How jaronchai.com is built: its design system, content and files."
+sitemap: false
 ---
 {% assign public_page_count = 7 %}
 {% assign utility_count = 3 %}

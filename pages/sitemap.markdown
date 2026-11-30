@@ -2,6 +2,8 @@
 layout: page
 title: Site index
 permalink: /sitemap/
+description: "A list of the pages, posts and talks on jaronchai.com."
+sitemap: false
 ---
 
 {% assign talks_sorted = site.data.talks | sort: "date" | reverse %}

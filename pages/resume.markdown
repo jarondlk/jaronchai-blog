@@ -2,12 +2,18 @@
 layout: page
 title: Resume
 permalink: /resume/
+profile: true
+description: "Resume of Jaronchai Dilokkalayakul, data engineer and PhD student at Tohoku University: research data platforms, ETL, vector search and LLM work, and IBM experience."
 ---
 
-<section class="resume-hero" aria-label="Resume contacts">
+<section class="resume-hero" aria-label="Summary and contacts">
+  <p class="about-deck">
+    I am Jaronchai Dilokkalayakul, a data engineer and PhD student at Tohoku University. I build research data platforms, ETL pipelines, vector search and LLM systems, and previously worked as a Data &amp; AI Engineer at IBM.
+  </p>
   <nav class="resume-links" aria-label="Resume links">
     <a href="mailto:{{ site.email }}">{{ site.email }}</a>
     <a href="https://www.linkedin.com/in/jaronchai/">LinkedIn</a>
+    <a href="https://github.com/{{ site.github_username }}" rel="me">GitHub</a>
   </nav>
 </section>
 

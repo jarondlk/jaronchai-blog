@@ -1,0 +1,28 @@
+{%- comment -%}
+  ProfilePage + Person structured data. Enabled with `profile: true` in front
+  matter (home, About, Resume). One @id ties all three pages to one person.
+{%- endcomment -%}
+{%- assign p = site.data.person -%}
+{%- assign home = "/" | absolute_url -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": {{ page.url | absolute_url | append: "#profile" | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "name": {{ page.title | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": {{ home | append: "#person" | jsonify }},
+    "name": {{ site.author | jsonify }},
+    "url": {{ home | jsonify }},
+    "description": {{ site.description | strip | jsonify }},
+    "jobTitle": {{ p.job_title | jsonify }},
+    "affiliation": [{% for o in p.affiliations %}{"@type": "Organization", "name": {{ o.name | jsonify }}, "url": {{ o.url | jsonify }}}{% unless forloop.last %}, {% endunless %}{% endfor %}],
+    "alumniOf": [{% for o in p.alumni_of %}{"@type": "CollegeOrUniversity", "name": {{ o.name | jsonify }}, "url": {{ o.url | jsonify }}}{% unless forloop.last %}, {% endunless %}{% endfor %}],
+    "award": {{ p.awards | jsonify }},
+    "knowsAbout": {{ p.knows_about | jsonify }},
+    "sameAs": {{ p.same_as | jsonify }}
+  }
+}
+</script>

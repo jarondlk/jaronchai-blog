@@ -3,6 +3,7 @@ layout: post
 title:  "Book note: Anything you want"
 date:   2021-09-02 00:00:00 +0700
 tags: book-note productivity
+description: "Notes on Anything You Want by Derek Sivers: a three-sentence summary, my impressions and who should read it."
 ---
 
 Author: Derek Sivers\

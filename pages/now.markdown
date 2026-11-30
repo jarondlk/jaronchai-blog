@@ -2,6 +2,7 @@
 layout: page
 title: Now
 permalink: /now/
+description: "What Jaronchai Dilokkalayakul is working on now as a PhD student at Tohoku University in Sendai, Japan."
 ---
 
 <section class="now-hero" aria-label="Now summary">

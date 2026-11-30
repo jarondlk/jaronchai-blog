@@ -5,6 +5,7 @@ date:   2021-09-29 00:00:00 +0700
 tags: project python machine-learning
 featured: false
 project: false
+description: "Intonator, a Flask web app that detects the tone of text using support vector machine classification and natural language processing."
 ---
 
 [Intonator][link] intonate tone of text with the help of machine learning model trained using Support vector machines classification and Natural language processing methods. Using Flask library to wrap the model into a web app.

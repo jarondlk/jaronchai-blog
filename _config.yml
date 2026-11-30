@@ -20,9 +20,11 @@
 
 title: Jaronchai Dilokkalayakul
 short_title: Jaronchai
+tagline: Data Engineer and Bioinformatics Researcher
 email: jaron.dilok@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Data engineer and bioinformatics researcher, focusing on heterogeneous data integration.
+  Jaronchai Dilokkalayakul is a data engineer and PhD student at Tohoku University,
+  building research data platforms, vector search and LLM systems.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://jaronchai.com" # the base hostname & protocol for your site, e.g. http://example.com
 timezone: Asia/Tokyo

@@ -1,0 +1,33 @@
+# Facts for search engines (_includes/person-schema.html).
+# Keep in step with the visible content on About and Resume.
+job_title: Data Platform Engineer
+affiliations:
+  - name: Tohoku University, Graduate School of Information Sciences
+    url: https://www.is.tohoku.ac.jp/en/
+  - name: Information Biology Laboratory, Tohoku University
+    url: https://www.bio.is.tohoku.ac.jp/en/
+  - name: WPI-AIMEC
+    url: https://wpi-aimec.jp/en/
+alumni_of:
+  - name: Tohoku University
+    url: https://www.tohoku.ac.jp/en/
+  - name: Thai-Nichi Institute of Technology
+    url: https://www.tni.ac.th/
+awards:
+  - MEXT Scholarship
+  - Medal of Academic Excellence
+knows_about:
+  - Data engineering
+  - Bioinformatics
+  - Data integration
+  - Data platforms
+  - ETL pipelines
+  - Vector databases
+  - Semantic search
+  - Large language models
+  - Retrieval-augmented generation
+# Public profiles that are linked from the site. Add ORCID and Google Scholar here
+# when they are also linked on Resume.
+same_as:
+  - https://www.linkedin.com/in/jaronchai/
+  - https://github.com/jarondlk

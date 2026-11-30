@@ -3,6 +3,7 @@ layout: post
 title:  "Things I have to remind myself once in a while"
 date:   2020-11-18 00:00:00 +0700
 tags:  productivity
+description: "A personal list of reminders about life that I come back to once in a while."
 ---
 
 Disclaimer: I am by no mean forcing you, the reader, to do any of this. I made this page to remind *myself*, and I just feel like they are worth sharing. But if you find any points in the list that relates to you and you could apply it for the your life, that’s amazing!! :3

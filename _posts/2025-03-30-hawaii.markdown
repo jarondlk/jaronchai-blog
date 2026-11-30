@@ -3,6 +3,7 @@ layout: post
 title:  "Talking about Planktons: First International Conference in Hawaii"
 date:   2025-03-30 07:00:00 +0700
 featured: true
+description: "Notes from a trip to Hawaii to present work on plankton classification with large language models and retrieval-augmented generation."
 ---
 
 ### Day 1: Departure & Arrival in Honolulu - March 3

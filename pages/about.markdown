@@ -2,6 +2,8 @@
 layout: page
 title: About
 permalink: /about/
+profile: true
+description: "About Jaronchai Dilokkalayakul: a PhD student at Tohoku University in Sendai working on bioinformatics, research data systems and practical AI."
 ---
 
 <section class="about-hero" aria-label="About summary">
@@ -11,9 +13,9 @@ permalink: /about/
   </p>
   <nav class="about-links" aria-label="Profile links">
     <a href="mailto:{{ site.email }}">Email</a>
-    <a href="{{ '/resume' | relative_url }}">Resume</a>
-    <a href="{{ '/talks' | relative_url }}">Talks</a>
-    <a href="{{ '/writings' | relative_url }}">Writing</a>
+    <a href="{{ '/resume/' | relative_url }}">Resume</a>
+    <a href="{{ '/talks/' | relative_url }}">Talks</a>
+    <a href="{{ '/writings/' | relative_url }}">Writing</a>
   </nav>
 </section>
 

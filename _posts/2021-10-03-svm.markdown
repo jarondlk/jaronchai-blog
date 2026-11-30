@@ -4,6 +4,7 @@ title:  "An overview of SVM and why I like the algorithm so much"
 date:   2021-10-03 00:00:00 +0700
 tags: 
 featured: false
+description: "A short introduction to support vector machines (SVM): what they are, how decision boundaries and margins work, and where they are used."
 ---
 
 Hey everyone! So, I recently used Support Vector Machines (SVM) in my final project for a course in my second year and I wanted to share my experience with all of you. In this post, I'll give a quick rundown of what SVM is, its usage, and some examples to help you understand it better. And if you're interested in learning more, I'll also suggest some reading materials at the end.

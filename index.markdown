@@ -1,6 +1,7 @@
 ---
 title: Jaronchai Dilokkalayakul
 layout: default
+profile: true
 ---
 
 {% assign talks_sorted = site.data.talks | sort: "date" | reverse %}
@@ -21,6 +22,11 @@ layout: default
     <p class="home-context">
       Data engineer and bioinformatics researcher, focusing on heterogeneous data integration. Based in Sendai, from Bangkok, previously a data engineer at IBM.
     </p>
+    <nav class="about-links" aria-label="Profile links">
+      <a href="{{ '/resume/' | relative_url }}">Resume</a>
+      <a href="https://www.linkedin.com/in/jaronchai/" rel="me">LinkedIn</a>
+      <a href="https://github.com/{{ site.github_username }}" rel="me">GitHub</a>
+    </nav>
   </div>
 
   <aside class="home-brief" aria-label="Affiliations">
@@ -126,7 +132,7 @@ layout: default
       <!-- <p class="section-kicker">Conference record</p> -->
       <h2 id="recent-talks">Recent talks</h2>
     </div>
-    <a class="section-link" href="{{ '/talks' | relative_url }}">All talks</a>
+    <a class="section-link" href="{{ '/talks/' | relative_url }}">All talks</a>
   </div>
 
   <ol class="talk-list talk-list--compact">
@@ -142,7 +148,7 @@ layout: default
       <!-- <p class="section-kicker">Selected works</p> -->
       <h2 id="selected-work">Selected notes</h2>
     </div>
-    <a class="section-link" href="{{ '/writings' | relative_url }}">All writing</a>
+    <a class="section-link" href="{{ '/writings/' | relative_url }}">All writing</a>
   </div>
 
   {% assign selected_urls = "" %}

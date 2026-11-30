@@ -48,3 +48,6 @@ make serve PORT=4000
 - Add `math: true` to a post's front matter to load MathJax.
 - Colours live as CSS custom properties in `_sass/minima/_tokens.scss` (light + dark). Use `--accent-ink`, not `--accent`, for text and icons.
 - Small enhancements (image viewer, Writings filter) are in `assets/js/site.js`; the site works without it.
+- Search engines: `sitemap.xml` and `robots.txt` are generated from templates. Set `sitemap: false` in front matter to leave a page or post out of the sitemap (this does not hide it from search engines).
+- Give each page and post a unique `description` of about 160 characters or fewer. Post descriptions also appear as summaries on Writings.
+- Pages with `profile: true` include structured data from `_data/person.yml`. Update that file when the resume changes, and list only facts and profile links that are visible on the site.
